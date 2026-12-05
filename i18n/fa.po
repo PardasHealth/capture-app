@@ -1660,10 +1660,10 @@ msgid "There was a problem deactivating the {{trackedEntityTypeName}}"
 msgstr "هنگام غیرفعال‌سازی {{trackedEntityTypeName}} مشکلی رخ داد"
 
 msgid "You do not have access to delete this {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "شما مجوز حذف این {{trackedEntityTypeName}} را ندارید"
 
 msgid "Delete {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "حذف {{trackedEntityTypeName}}"
 
 msgid ""
 "Are you sure you want to delete this {{trackedEntityTypeName}}? This will "
@@ -1675,109 +1675,109 @@ msgstr ""
 "{{enrollmentsLabel}} and {{eventsLabel}} in all programs."
 
 msgid "There was a problem deleting the {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "هنگام حذف {{trackedEntityTypeName}} مشکلی رخ داد"
 
 msgid "Yes, delete {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "بله، {{trackedEntityTypeName}} را حذف کن"
 
 msgid "View profile"
-msgstr ""
+msgstr "مشاهده نمایه"
 
 msgid "Profile widget could not be loaded. Please try again later"
-msgstr ""
+msgstr "بارگذاری ابزارک نمایه ممکن نبود. لطفاً بعداً دوباره تلاش کنید"
 
 msgid "No {{attributesLabel}} configured for {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "هیچ {{attributesLabel}} برای {{trackedEntityTypeName}} پیکربندی نشده است"
 
 msgid "No {{attributesLabel}} configured"
-msgstr ""
+msgstr "هیچ {{attributesLabel}} پیکربندی نشده است"
 
 msgid "No {{attributesLabel}} configured to display"
-msgstr ""
+msgstr "هیچ {{attributesLabel}} برای نمایش پیکربندی نشده است"
 
 msgid "{{trackedEntityTypeName}} profile"
-msgstr ""
+msgstr "نمایه {{trackedEntityTypeName}}"
 
 msgid "Choose a {{linkableStageLabel}} {{eventLabel}}"
-msgstr ""
+msgstr "انتخاب {{eventLabel}} از {{linkableStageLabel}}"
 
 msgid "Select an {{eventLabel}}"
-msgstr ""
+msgstr "انتخاب {{eventLabel}}"
 
 msgid "{{ linkableStageLabel }} can only have one {{eventLabel}}"
-msgstr ""
+msgstr "{{ linkableStageLabel }} فقط می‌تواند یک {{eventLabel}} داشته باشد"
 
 msgid "Enter details now"
-msgstr ""
+msgstr "اکنون جزئیات را وارد کنید"
 
 msgid "{{ linkableStageLabel }} has no linkable {{eventsLabel}}"
-msgstr ""
+msgstr "{{ linkableStageLabel }} هیچ {{eventsLabel}} قابل پیوندی ندارد"
 
 msgid "Link to an existing {{eventLabel}}"
-msgstr ""
+msgstr "پیوند به {{eventLabel}} موجود"
 
 msgid "Actions - {{relationshipName}}"
-msgstr ""
+msgstr "اقدامات - {{relationshipName}}"
 
 msgid "Ambiguous {{relationshipsLabel}}, contact system administrator"
-msgstr ""
+msgstr "{{relationshipsLabel}} مبهم است؛ با مدیر سامانه تماس بگیرید"
 
 msgid "Enter details"
-msgstr ""
+msgstr "وارد کردن جزئیات"
 
 msgid "Linked {{eventLabel}}"
-msgstr ""
+msgstr "{{eventLabel}} پیوندشده"
 
 msgid "The {{eventLabel}} was successfully linked"
-msgstr ""
+msgstr "{{eventLabel}} با موفقیت پیوند داده شد"
 
 msgid "An error occurred while linking the {{eventLabel}}"
-msgstr ""
+msgstr "هنگام پیوند دادن {{eventLabel}} خطایی رخ داد"
 
 msgid "Scheduled date"
-msgstr ""
+msgstr "تاریخ زمان‌بندی"
 
 msgid "Report date"
-msgstr ""
+msgstr "تاریخ گزارش"
 
 msgid "Please enter a date"
-msgstr ""
+msgstr "لطفاً تاریخ را وارد کنید"
 
 msgid "Please select a valid {{eventLabel}}"
-msgstr ""
+msgstr "لطفاً {{eventLabel}} معتبری انتخاب کنید"
 
 msgid "This {{programStageLabel}} can only have one {{eventLabel}}"
-msgstr ""
+msgstr "این {{programStageLabel}} فقط می‌تواند یک {{eventLabel}} داشته باشد"
 
 msgid "New {{ eventName }} {{eventLabel}}"
-msgstr ""
+msgstr "{{eventLabel}} جدید {{ eventName }}"
 
 msgid "Show {{ rest }} more"
-msgstr ""
+msgstr "نمایش {{ rest }} مورد دیگر"
 
 msgid "Go to full {{ eventName }}"
-msgstr ""
+msgstr "رفتن به نمای کامل {{ eventName }}"
 
 msgid "{{eventsLabel}} could not be retrieved. Please try again later."
-msgstr ""
+msgstr "دریافت {{eventsLabel}} ممکن نبود. لطفاً بعداً دوباره تلاش کنید."
 
 msgid "{{ overdueEvents }} overdue"
-msgstr ""
+msgstr "{{ overdueEvents }} مورد عقب‌افتاده"
 
 msgid "{{ scheduledEvents }} scheduled"
-msgstr ""
+msgstr "{{ scheduledEvents }} مورد زمان‌بندی‌شده"
 
 msgid "No {{programStagesLabel}} found in this program"
-msgstr ""
+msgstr "هیچ {{programStagesLabel}} در این برنامه یافت نشد"
 
 msgid "{{programStagesLabel}} and {{eventsLabel}}"
-msgstr ""
+msgstr "{{programStagesLabel}} و {{eventsLabel}}"
 
 msgid "An error occurred while unlinking and deleting the {{eventLabel}}."
-msgstr ""
+msgstr "هنگام قطع پیوند و حذف {{eventLabel}} خطایی رخ داد."
 
 msgid "Unlink and delete linked {{eventLabel}}"
-msgstr ""
+msgstr "قطع پیوند و حذف {{eventLabel}} پیوندشده"
 
 msgid ""
 "Are you sure you want to remove the link and delete the linked "
@@ -1794,13 +1794,13 @@ msgstr ""
 "related data."
 
 msgid "Yes, unlink and delete linked {{eventLabel}}"
-msgstr ""
+msgstr "بله، پیوند را قطع و {{eventLabel}} پیوندشده را حذف کن"
 
 msgid "Unlink {{eventLabel}}"
-msgstr ""
+msgstr "قطع پیوند {{eventLabel}}"
 
 msgid "Are you sure you want to remove the link between these {{eventsLabel}}?"
-msgstr ""
+msgstr "آیا از حذف پیوند بین این {{eventsLabel}} مطمئن هستید؟"
 
 msgid ""
 "This action removes the link itself, but the linked {{eventLabel}} will "
@@ -1810,13 +1810,13 @@ msgstr ""
 "remain."
 
 msgid "Yes, unlink {{eventLabel}}"
-msgstr ""
+msgstr "بله، پیوند {{eventLabel}} را قطع کن"
 
 msgid "View linked {{eventLabel}}"
-msgstr ""
+msgstr "مشاهده {{eventLabel}} پیوندشده"
 
 msgid "You do not have access to remove the link between these {{eventsLabel}}"
-msgstr ""
+msgstr "شما مجوز حذف پیوند بین این {{eventsLabel}} را ندارید"
 
 msgid ""
 "You do not have access to remove the link and delete the linked "
@@ -1826,58 +1826,58 @@ msgstr ""
 "{{eventLabel}}"
 
 msgid "An error occurred while loading the widget."
-msgstr ""
+msgstr "هنگام بارگذاری ابزارک خطایی رخ داد."
 
 msgid "Scheduled"
 msgstr "زمان‌بندی‌شده"
 
 msgid "Changelog"
-msgstr ""
+msgstr "تاریخچه تغییرات"
 
 msgid "No changes to display"
-msgstr ""
+msgstr "هیچ تغییری برای نمایش وجود ندارد"
 
 msgid "Data item"
-msgstr ""
+msgstr "قلم داده"
 
 msgid "Updated"
-msgstr ""
+msgstr "به‌روزرسانی‌شده"
 
 msgid "Created"
-msgstr ""
+msgstr "ایجادشده"
 
 msgid "Deleted"
-msgstr ""
+msgstr "حذف‌شده"
 
 msgid "Sort by date"
-msgstr ""
+msgstr "مرتب‌سازی بر اساس تاریخ"
 
 msgid "User"
-msgstr ""
+msgstr "کاربر"
 
 msgid "Sort by username"
-msgstr ""
+msgstr "مرتب‌سازی بر اساس نام کاربری"
 
 msgid "Sort by data item"
-msgstr ""
+msgstr "مرتب‌سازی بر اساس قلم داده"
 
 msgid "Change"
-msgstr ""
+msgstr "تغییر"
 
 msgid "Value"
-msgstr ""
+msgstr "مقدار"
 
 msgid "File"
-msgstr ""
+msgstr "فایل"
 
 msgid "Image"
-msgstr ""
+msgstr "تصویر"
 
 msgid "New {{trackedEntityTypeName}} {{relationshipLabel}}"
-msgstr ""
+msgstr "{{relationshipLabel}} جدید برای {{trackedEntityTypeName}}"
 
 msgid "Missing implementation step"
-msgstr ""
+msgstr "مرحله پیاده‌سازی موجود نیست"
 
 msgid "Go back without saving {{relationshipLabel}}"
 msgstr ""
