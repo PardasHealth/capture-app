@@ -1880,16 +1880,16 @@ msgid "Missing implementation step"
 msgstr "مرحله پیاده‌سازی موجود نیست"
 
 msgid "Go back without saving {{relationshipLabel}}"
-msgstr ""
+msgstr "بازگشت بدون ذخیره {{relationshipLabel}}"
 
 msgid "New {{relationshipLabel}}"
-msgstr ""
+msgstr "{{relationshipLabel}} جدید"
 
 msgid "Link to an existing {{tetName}}"
-msgstr ""
+msgstr "پیوند به {{tetName}} موجود"
 
 msgid "An error occurred while adding the {{relationshipLabel}}"
-msgstr ""
+msgstr "هنگام افزودن {{relationshipLabel}} خطایی رخ داد"
 
 msgid ""
 "Something went wrong while loading {{relationshipsLabel}}. Please try again "
@@ -1899,37 +1899,37 @@ msgstr ""
 "later."
 
 msgid "{{trackedEntityTypeName}} {{relationshipsLabel}}"
-msgstr ""
+msgstr "{{relationshipsLabel}} مربوط به {{trackedEntityTypeName}}"
 
 msgid "Delete {{relationshipLabel}}"
-msgstr ""
+msgstr "حذف {{relationshipLabel}}"
 
 msgid "Deleting the {{relationshipLabel}} is permanent and cannot be undone."
-msgstr ""
+msgstr "حذف {{relationshipLabel}} دائمی و غیرقابل بازگشت است."
 
 msgid "Are you sure you want to delete this {{relationshipLabel}}?"
-msgstr ""
+msgstr "آیا از حذف این {{relationshipLabel}} مطمئن هستید؟"
 
 msgid "Yes, delete {{relationshipLabel}}"
-msgstr ""
+msgstr "بله، {{relationshipLabel}} را حذف کن"
 
 msgid "An error occurred while deleting the {{relationshipLabel}}."
-msgstr ""
+msgstr "هنگام حذف {{relationshipLabel}} خطایی رخ داد."
 
 msgid "This {{enrollmentLabel}} doesn't have any {{relationshipsLabel}}"
-msgstr ""
+msgstr "این {{enrollmentLabel}} هیچ {{relationshipsLabel}} ندارد"
 
 msgid "Type"
-msgstr ""
+msgstr "نوع"
 
 msgid "Created date"
-msgstr ""
+msgstr "تاریخ ایجاد"
 
 msgid "{{programStageLabel}} name"
-msgstr ""
+msgstr "نام {{programStageLabel}}"
 
 msgid "Working list could not be loaded"
-msgstr ""
+msgstr "بارگذاری فهرست کاری ممکن نبود"
 
 msgid ""
 "{{occurredAt}} belongs to an expired period. {{eventLabel}} cannot be "
@@ -1939,49 +1939,49 @@ msgstr ""
 "deleted"
 
 msgid "Download data..."
-msgstr ""
+msgstr "دانلود داده‌ها..."
 
 msgid "an error occurred loading working lists"
-msgstr ""
+msgstr "هنگام بارگذاری فهرست‌های کاری خطایی رخ داد"
 
 msgid "You do not have access to complete {{eventsLabel}}"
-msgstr ""
+msgstr "شما مجوز تکمیل {{eventsLabel}} را ندارید"
 
 msgid "There is a bulk data entry with unsaved changes"
-msgstr ""
+msgstr "ورود گروهی داده‌ها دارای تغییرات ذخیره‌نشده است"
 
 msgid "Complete {{eventsLabel}}"
-msgstr ""
+msgstr "تکمیل {{eventsLabel}}"
 
 msgid "Are you sure you want to complete all active {{eventsLabel}} in selection?"
-msgstr ""
+msgstr "آیا از تکمیل همه {{eventsLabel}} فعال انتخاب‌شده مطمئن هستید؟"
 
 msgid "There are no active {{eventsLabel}} to complete in the current selection."
-msgstr ""
+msgstr "هیچ {{eventsLabel}} فعالی برای تکمیل در انتخاب فعلی وجود ندارد."
 
 msgid "Error completing {{eventsLabel}}"
-msgstr ""
+msgstr "خطا در تکمیل {{eventsLabel}}"
 
 msgid "There was an error completing the {{eventsLabel}}."
-msgstr ""
+msgstr "هنگام تکمیل {{eventsLabel}} خطایی رخ داد."
 
 msgid "An error occurred while completing {{eventsLabel}}"
-msgstr ""
+msgstr "هنگام تکمیل {{eventsLabel}} خطایی رخ داد"
 
 msgid "You do not have access to delete {{eventsLabel}}"
-msgstr ""
+msgstr "شما مجوز حذف {{eventsLabel}} را ندارید"
 
 msgid "Delete {{eventsLabel}}"
-msgstr ""
+msgstr "حذف {{eventsLabel}}"
 
 msgid "This cannot be undone."
-msgstr ""
+msgstr "این اقدام قابل بازگشت نیست."
 
 msgid "Are you sure you want to delete the selected {{eventsLabel}}?"
-msgstr ""
+msgstr "آیا از حذف {{eventsLabel}} انتخاب‌شده مطمئن هستید؟"
 
 msgid "Error deleting {{eventsLabel}}"
-msgstr ""
+msgstr "خطا در حذف {{eventsLabel}}"
 
 msgid ""
 "There was an error while deleting the {{eventsLabel}}. Please see the "
@@ -1991,25 +1991,25 @@ msgstr ""
 "details below."
 
 msgid "An error occurred while deleting the {{eventsLabel}}"
-msgstr ""
+msgstr "هنگام حذف {{eventsLabel}} خطایی رخ داد"
 
 msgid "Owner {{orgUnitLabel}}"
-msgstr ""
+msgstr "{{orgUnitLabel}} مالک"
 
 msgid "Registration Date"
-msgstr ""
+msgstr "تاریخ ثبت‌نام"
 
 msgid "{{eventLabel}} {{orgUnitLabel}}"
-msgstr ""
+msgstr "{{orgUnitLabel}} مربوط به {{eventLabel}}"
 
 msgid "{{enrollmentLabel}} status"
-msgstr ""
+msgstr "وضعیت {{enrollmentLabel}}"
 
 msgid "Choose a {{programStageLabel}} to filter by {{label}}"
-msgstr ""
+msgstr "برای فیلتر بر اساس {{label}} یک {{programStageLabel}} انتخاب کنید"
 
 msgid "You do not have access to bulk complete {{enrollmentsLabel}}"
-msgstr ""
+msgstr "شما مجوز تکمیل گروهی {{enrollmentsLabel}} را ندارید"
 
 msgid ""
 "An unexpected error occurred while fetching the {{enrollmentsLabel}}. "
@@ -2019,10 +2019,10 @@ msgstr ""
 "Please try again."
 
 msgid "There are currently no active {{enrollmentsLabel}} in the selection."
-msgstr ""
+msgstr "در حال حاضر هیچ {{enrollmentsLabel}} فعالی در انتخاب وجود ندارد."
 
 msgid "All {{enrollmentsLabel}} are already completed or cancelled."
-msgstr ""
+msgstr "همه {{enrollmentsLabel}} قبلاً تکمیل یا لغو شده‌اند."
 
 msgid ""
 "This action will complete {{count}} active {{enrollmentLabel}} in your "
@@ -2051,13 +2051,13 @@ msgstr[1] ""
 "changed."
 
 msgid "Mark all {{eventsLabel}} within {{enrollmentsLabel}} as complete"
-msgstr ""
+msgstr "علامت‌گذاری همه {{eventsLabel}} در {{enrollmentsLabel}} به‌عنوان تکمیل‌شده"
 
 msgid "Complete {{enrollmentsLabel}}"
-msgstr ""
+msgstr "تکمیل {{enrollmentsLabel}}"
 
 msgid "No active {{enrollmentsLabel}} to complete"
-msgstr ""
+msgstr "هیچ {{enrollmentsLabel}} فعالی برای تکمیل وجود ندارد"
 
 msgid "Complete {{count}} {{enrollmentLabel}}"
 msgid_plural "Complete {{count}} {{enrollmentLabel}}"
@@ -2065,16 +2065,16 @@ msgstr[0] "Complete {{count}} {{enrollmentLabel}}"
 msgstr[1] "Complete {{count}} {{enrollmentsLabel}}"
 
 msgid "Error completing {{enrollmentsLabel}}"
-msgstr ""
+msgstr "خطا در تکمیل {{enrollmentsLabel}}"
 
 msgid "An error occurred when completing the {{enrollmentsLabel}}"
-msgstr ""
+msgstr "هنگام تکمیل {{enrollmentsLabel}} خطایی رخ داد"
 
 msgid "An unknown error occurred when completing {{enrollmentsLabel}}"
-msgstr ""
+msgstr "هنگام تکمیل {{enrollmentsLabel}} خطای ناشناخته‌ای رخ داد"
 
 msgid "You do not have access to delete {{enrollmentsLabel}}"
-msgstr ""
+msgstr "شما مجوز حذف {{enrollmentsLabel}} را ندارید"
 
 msgid ""
 "An error occurred while loading the selected {{enrollmentsLabel}}. Please "
@@ -2099,7 +2099,7 @@ msgstr[0] "Cancelled {{enrollmentsLabel}} ({{count}})"
 msgstr[1] "Cancelled {{enrollmentsLabel}} ({{count}})"
 
 msgid "Error deleting {{enrollmentsLabel}}"
-msgstr ""
+msgstr "خطا در حذف {{enrollmentsLabel}}"
 
 msgid ""
 "There was an error while deleting the {{enrollmentsLabel}}. Please see the "
@@ -2109,7 +2109,7 @@ msgstr ""
 "details below."
 
 msgid "Delete selected {{enrollmentsLabel}}"
-msgstr ""
+msgstr "حذف {{enrollmentsLabel}} انتخاب‌شده"
 
 msgid "Delete {{count}} {{enrollmentLabel}}"
 msgid_plural "Delete {{count}} {{enrollmentLabel}}"
@@ -2117,64 +2117,64 @@ msgstr[0] "Delete {{count}} {{enrollmentLabel}}"
 msgstr[1] "Delete {{count}} {{enrollmentsLabel}}"
 
 msgid "Delete {{enrollmentsLabel}}"
-msgstr ""
+msgstr "حذف {{enrollmentsLabel}}"
 
 msgid "An error occurred when deleting {{enrollmentsLabel}}"
-msgstr ""
+msgstr "هنگام حذف {{enrollmentsLabel}} خطایی رخ داد"
 
 msgid "Working list could not be updated"
-msgstr ""
+msgstr "به‌روزرسانی فهرست کاری ممکن نبود"
 
 msgid "an error occurred loading the working lists"
-msgstr ""
+msgstr "هنگام بارگذاری فهرست‌های کاری خطایی رخ داد"
 
 msgid "Update view"
-msgstr ""
+msgstr "به‌روزرسانی نما"
 
 msgid "Save current view..."
-msgstr ""
+msgstr "ذخیره نمای فعلی..."
 
 msgid "Save current view as..."
-msgstr ""
+msgstr "ذخیره نمای فعلی با نام جدید..."
 
 msgid "Delete view"
-msgstr ""
+msgstr "حذف نما"
 
 msgid "Share view..."
-msgstr ""
+msgstr "اشتراک‌گذاری نما..."
 
 msgid "Do you really want to delete the '{{templateName}}' view?"
-msgstr ""
+msgstr "آیا واقعاً می‌خواهید نمای «{{templateName}}» را حذف کنید؟"
 
 msgid "Confirm"
 msgstr "تأیید"
 
 msgid "Save As view"
-msgstr ""
+msgstr "ذخیره نما با نام جدید"
 
 msgid "View name"
-msgstr ""
+msgstr "نام نما"
 
 msgid "Show Less"
-msgstr ""
+msgstr "نمایش کمتر"
 
 msgid "Show All"
-msgstr ""
+msgstr "نمایش همه"
 
 msgid "Add to ongoing bulk data entry"
-msgstr ""
+msgstr "افزودن به ورود گروهی داده‌های در حال انجام"
 
 msgid "Add page to ongoing bulk data entry"
-msgstr ""
+msgstr "افزودن صفحه به ورود گروهی داده‌های در حال انجام"
 
 msgid "Available bulk entry forms"
-msgstr ""
+msgstr "فرم‌های ورود گروهی موجود"
 
 msgid "Open in bulk data entry"
-msgstr ""
+msgstr "باز کردن در ورود گروهی داده‌ها"
 
 msgid "Open page in bulk data entry"
-msgstr ""
+msgstr "باز کردن صفحه در ورود گروهی داده‌ها"
 
 msgid "{{count}} selected"
 msgid_plural "{{count}} selected"
@@ -2182,160 +2182,160 @@ msgstr[0] "{{count}} selected"
 msgstr[1] "{{count}} selected"
 
 msgid "Deselect all"
-msgstr ""
+msgstr "لغو انتخاب همه"
 
 msgid "Details (Advanced)"
-msgstr ""
+msgstr "جزئیات (پیشرفته)"
 
 msgid "An unknown error occurred."
-msgstr ""
+msgstr "خطای ناشناخته‌ای رخ داد."
 
 msgid "Download as JSON"
-msgstr ""
+msgstr "دانلود با قالب JSON"
 
 msgid "Download as CSV"
-msgstr ""
+msgstr "دانلود با قالب CSV"
 
 msgid "Download with current filters"
-msgstr ""
+msgstr "دانلود با فیلترهای فعلی"
 
 msgid "Exact matches only"
-msgstr ""
+msgstr "فقط موارد کاملاً منطبق"
 
 msgid "Must match the start of the value"
-msgstr ""
+msgstr "باید با ابتدای مقدار مطابقت داشته باشد"
 
 msgid "Must match the end of the value"
-msgstr ""
+msgstr "باید با انتهای مقدار مطابقت داشته باشد"
 
 msgid "enrollments"
-msgstr ""
+msgstr "ثبت‌نام‌ها"
 
 msgid "event"
-msgstr ""
+msgstr "رویداد"
 
 msgid "events"
-msgstr ""
+msgstr "رویدادها"
 
 msgid "program stage"
-msgstr ""
+msgstr "مرحله برنامه"
 
 msgid "program stages"
-msgstr ""
+msgstr "مراحل برنامه"
 
 msgid "note"
-msgstr ""
+msgstr "یادداشت"
 
 msgid "notes"
-msgstr ""
+msgstr "یادداشت‌ها"
 
 msgid "relationship"
-msgstr ""
+msgstr "رابطه"
 
 msgid "relationships"
-msgstr ""
+msgstr "روابط"
 
 msgid "attribute"
-msgstr ""
+msgstr "ویژگی"
 
 msgid "attributes"
-msgstr ""
+msgstr "ویژگی‌ها"
 
 msgid "organisation unit"
-msgstr ""
+msgstr "واحد سازمانی"
 
 msgid "follow-up"
-msgstr ""
+msgstr "پیگیری"
 
 msgid "Scheduled{{ escape }} due {{ time }}"
-msgstr ""
+msgstr "زمان‌بندی‌شده{{ escape }} سررسید {{ time }}"
 
 msgid "Overdue{{ escape }} due {{ time }}"
-msgstr ""
+msgstr "عقب‌افتاده{{ escape }} سررسید {{ time }}"
 
 msgid "Overdue"
-msgstr ""
+msgstr "عقب‌افتاده"
 
 msgid "Skipped"
-msgstr ""
+msgstr "ردشده"
 
 msgid "{{trackedEntityName}} in program{{escape}} {{programName}}"
-msgstr ""
+msgstr "{{trackedEntityName}} در برنامه{{escape}} {{programName}}"
 
 msgid "Program not found"
-msgstr ""
+msgstr "برنامه یافت نشد"
 
 msgid "Program is not a tracker program"
-msgstr ""
+msgstr "برنامه از نوع پیگیری نیست"
 
 msgid "Could not save {{eventLabel}}"
-msgstr ""
+msgstr "ذخیره {{eventLabel}} ممکن نبود"
 
 msgid "Could not delete {{eventLabel}}"
-msgstr ""
+msgstr "حذف {{eventLabel}} ممکن نبود"
 
 msgid "Could not save working list"
-msgstr ""
+msgstr "ذخیره فهرست کاری ممکن نبود"
 
 msgid "Could not add working list"
-msgstr ""
+msgstr "افزودن فهرست کاری ممکن نبود"
 
 msgid "Could not delete working list"
-msgstr ""
+msgstr "حذف فهرست کاری ممکن نبود"
 
 msgid "Search failed. Please try again."
-msgstr ""
+msgstr "جستجو ناموفق بود. لطفاً دوباره تلاش کنید."
 
 msgid "Error saving tracked entity instance"
-msgstr ""
+msgstr "خطا در ذخیره نمونه موجودیت تحت پیگیری"
 
 msgid "Error saving {{enrollmentLabel}}"
-msgstr ""
+msgstr "خطا در ذخیره {{enrollmentLabel}}"
 
 msgid "Error saving the {{enrollmentLabel}} {{eventLabel}}"
-msgstr ""
+msgstr "خطا در ذخیره {{eventLabel}} مربوط به {{enrollmentLabel}}"
 
 msgid "Error deleting the {{enrollmentLabel}} {{eventLabel}}"
-msgstr ""
+msgstr "خطا در حذف {{eventLabel}} مربوط به {{enrollmentLabel}}"
 
 msgid "Error editing the {{eventLabel}}, the changes made were not saved"
-msgstr ""
+msgstr "خطا در ویرایش {{eventLabel}}؛ تغییرات ذخیره نشدند"
 
 msgid "Error updating the Assignee"
-msgstr ""
+msgstr "خطا در به‌روزرسانی مسئول"
 
 msgid "Could not save {{enrollmentLabel}} {{noteLabel}}"
-msgstr ""
+msgstr "ذخیره {{noteLabel}} مربوط به {{enrollmentLabel}} ممکن نبود"
 
 msgid "Could not save {{eventLabel}} {{noteLabel}}"
-msgstr ""
+msgstr "ذخیره {{noteLabel}} مربوط به {{eventLabel}} ممکن نبود"
 
 msgid "There was an error fetching metadata"
-msgstr ""
+msgstr "هنگام دریافت فراداده خطایی رخ داد"
 
 msgid "Please provide a valid date and time"
-msgstr ""
+msgstr "لطفاً تاریخ و زمان معتبری وارد کنید"
 
 msgid "Please provide a valid time"
-msgstr ""
+msgstr "لطفاً زمان معتبری وارد کنید"
 
 msgid "Please provide a valid url"
-msgstr ""
+msgstr "لطفاً نشانی اینترنتی معتبری وارد کنید"
 
 msgid "Please provide a valid email address"
-msgstr ""
+msgstr "لطفاً نشانی ایمیل معتبری وارد کنید"
 
 msgid "Please provide a valid age"
-msgstr ""
+msgstr "لطفاً سن معتبری وارد کنید"
 
 msgid "Please provide a valid phone number"
-msgstr ""
+msgstr "لطفاً شماره تلفن معتبری وارد کنید"
 
 msgid "Please provide a valid selection."
-msgstr ""
+msgstr "لطفاً گزینه معتبری انتخاب کنید."
 
 msgid "This value already exists"
-msgstr ""
+msgstr "این مقدار از قبل وجود دارد"
 
 msgid "\"From\" cannot be greater than \"To\""
 msgstr "\"From\" cannot be greater than \"To\""
@@ -2348,16 +2348,16 @@ msgstr ""
 "to perform a search"
 
 msgid "Checking..."
-msgstr ""
+msgstr "در حال بررسی..."
 
 msgid "Please provide a valid positive integer"
-msgstr ""
+msgstr "لطفاً عدد صحیح مثبت معتبری وارد کنید"
 
 msgid "Please enter a valid time"
-msgstr ""
+msgstr "لطفاً زمان معتبری وارد کنید"
 
 msgid "Please enter a time"
-msgstr ""
+msgstr "لطفاً زمان را وارد کنید"
 
 msgid ""
 "The following {{attributeLabel}} type is not supported for searching and "
