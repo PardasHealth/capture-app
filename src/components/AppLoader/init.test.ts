@@ -1,7 +1,4 @@
-import { describe, expect, it } from '@jest/globals';
-import type { jest as JestAPI } from '@jest/globals';
-
-declare const jest: typeof JestAPI;
+import { describe, expect, it, jest } from '@jest/globals';
 import i18n from '@dhis2/d2-i18n';
 import { CurrentLocaleData } from 'capture-core/utils/localeData/CurrentLocaleData';
 import { getDateFnLocale } from './getDateFnLocale';
@@ -11,30 +8,30 @@ import { initializeAsync } from './init';
 jest.mock('@dhis2/d2-i18n', () => ({
     __esModule: true,
     default: {
-        changeLanguage: jest.fn(),
-        setDefaultNamespace: jest.fn(),
-        t: jest.fn(),
+        changeLanguage: require('@jest/globals').jest.fn(),
+        setDefaultNamespace: require('@jest/globals').jest.fn(),
+        t: require('@jest/globals').jest.fn(),
     },
 }));
 jest.mock('capture-core/metaDataStoreLoaders', () => ({
-    loadMetaData: jest.fn(),
-    cacheSystemSettings: jest.fn(),
+    loadMetaData: require('@jest/globals').jest.fn(),
+    cacheSystemSettings: require('@jest/globals').jest.fn(),
 }));
 jest.mock('capture-core/metaDataMemoryStoreBuilders', () => ({
-    buildMetaDataAsync: jest.fn(),
-    buildSystemSettingsAsync: jest.fn(),
+    buildMetaDataAsync: require('@jest/globals').jest.fn(),
+    buildSystemSettingsAsync: require('@jest/globals').jest.fn(),
 }));
 jest.mock('capture-core/storageControllers', () => ({
-    initStorageControllers: jest.fn(),
+    initStorageControllers: require('@jest/globals').jest.fn(),
 }));
 jest.mock('capture-core/rules/rulesEngine', () => ({
-    initRulesEngine: jest.fn(),
+    initRulesEngine: require('@jest/globals').jest.fn(),
 }));
 jest.mock('./getDateFnLocale', () => ({
-    getDateFnLocale: jest.fn(async () => ({})),
+    getDateFnLocale: require('@jest/globals').jest.fn(async () => ({})),
 }));
 jest.mock('./getMomentLocale', () => ({
-    getMomentLocale: jest.fn(async () => ({})),
+    getMomentLocale: require('@jest/globals').jest.fn(async () => ({})),
 }));
 
 describe('Capture locale initialization', () => {
