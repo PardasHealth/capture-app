@@ -1007,10 +1007,10 @@ msgid "Warnings"
 msgstr "هشدارها"
 
 msgid "{{eventLabel}} could not be loaded. Are you sure it exists?"
-msgstr ""
+msgstr "بارگذاری {{eventLabel}} ممکن نبود. آیا از وجود آن مطمئن هستید؟"
 
 msgid "{{eventLabel}} could not be loaded"
-msgstr ""
+msgstr "بارگذاری {{eventLabel}} ممکن نبود"
 
 msgid ""
 "Could not load the requested data. It may not exist or you may not have "
@@ -1020,31 +1020,31 @@ msgstr ""
 "access."
 
 msgid "{{orgUnitLabel}} could not be loaded"
-msgstr ""
+msgstr "بارگذاری {{orgUnitLabel}} ممکن نبود"
 
 msgid "tracked entity instance"
-msgstr ""
+msgstr "نمونه موجودیت تحت پیگیری"
 
 msgid "All accessible"
-msgstr ""
+msgstr "همه موارد قابل دسترسی"
 
 msgid "Selected"
-msgstr ""
+msgstr "انتخاب‌شده"
 
 msgid "Please select an {{orgUnitLabel}}."
-msgstr ""
+msgstr "لطفاً یک {{orgUnitLabel}} انتخاب کنید."
 
 msgid "{{orgUnitLabel}} scope"
-msgstr ""
+msgstr "محدوده {{orgUnitLabel}}"
 
 msgid "Selected program"
-msgstr ""
+msgstr "برنامه انتخاب‌شده"
 
 msgid "Search {{uniqueAttrName}}"
-msgstr ""
+msgstr "جستجوی {{uniqueAttrName}}"
 
 msgid "Search by {{attributesLabel}}"
-msgstr ""
+msgstr "جستجو بر اساس {{attributesLabel}}"
 
 msgid "Fill in at least {{count}} {{attributeLabel}} to search"
 msgid_plural "Fill in at least {{count}} {{attributeLabel}} to search"
@@ -1052,124 +1052,124 @@ msgstr[0] "Fill in at least {{count}} {{attributeLabel}} to search"
 msgstr[1] "Fill in at least {{count}} {{attributesLabel}} to search"
 
 msgid "Search {{attributeName}}"
-msgstr ""
+msgstr "جستجوی {{attributeName}}"
 
 msgid "Missing search criteria"
-msgstr ""
+msgstr "معیارهای جستجو وارد نشده‌اند"
 
 msgid "Please fill in {{uniqueTEAName}} to search"
-msgstr ""
+msgstr "لطفاً برای جستجو {{uniqueTEAName}} را وارد کنید"
 
 msgid "Back to search"
-msgstr ""
+msgstr "بازگشت به جستجو"
 
 msgid "Search form is missing. See log for details"
-msgstr ""
+msgstr "فرم جستجو موجود نیست. برای جزئیات، گزارش را بررسی کنید"
 
 msgid "Could not retrieve metadata. Please try again later."
-msgstr ""
+msgstr "دریافت فراداده ممکن نبود. لطفاً بعداً دوباره تلاش کنید."
 
 msgid "The {{enrollmentLabel}} {{eventLabel}} data could not be found"
-msgstr ""
+msgstr "داده‌های {{eventLabel}} مربوط به {{enrollmentLabel}} یافت نشد"
 
 msgid "Loading"
 msgstr "در حال بارگذاری"
 
 msgid "An error occurred while loading the form"
-msgstr ""
+msgstr "هنگام بارگذاری فرم خطایی رخ داد"
 
 msgid "First Page"
-msgstr ""
+msgstr "صفحه اول"
 
 msgid "Previous Page"
-msgstr ""
+msgstr "صفحه قبل"
 
 msgid "Next Page"
-msgstr ""
+msgstr "صفحه بعد"
 
 msgid "Possible duplicates found"
-msgstr ""
+msgstr "موارد تکراری احتمالی یافت شدند"
 
 msgid "An error occurred loading possible duplicates"
-msgstr ""
+msgstr "هنگام بارگذاری موارد تکراری احتمالی خطایی رخ داد"
 
 msgid "View only - {{message}}"
-msgstr ""
+msgstr "فقط مشاهده - {{message}}"
 
 msgid "View only"
-msgstr ""
+msgstr "فقط مشاهده"
 
 msgid "You only have view access to this {{enrollmentLabel}}"
-msgstr ""
+msgstr "شما فقط مجوز مشاهده این {{enrollmentLabel}} را دارید"
 
 msgid "You only have view access to this program"
-msgstr ""
+msgstr "شما فقط مجوز مشاهده این برنامه را دارید"
 
 msgid "You only have view access to this {{trackedEntityName}}"
-msgstr ""
+msgstr "شما فقط مجوز مشاهده این {{trackedEntityName}} را دارید"
 
 msgid "You only have view access to this tracked entity type"
-msgstr ""
+msgstr "شما فقط مجوز مشاهده این نوع موجودیت تحت پیگیری را دارید"
 
 msgid "You only have view access to these {{programStagesLabel}}"
-msgstr ""
+msgstr "شما فقط مجوز مشاهده این {{programStagesLabel}} را دارید"
 
 msgid "You only have view access to this {{programStageLabel}}"
-msgstr ""
+msgstr "شما فقط مجوز مشاهده این {{programStageLabel}} را دارید"
 
 msgid "This {{eventLabel}} is outside the editing period"
-msgstr ""
+msgstr "این {{eventLabel}} خارج از بازه مجاز ویرایش است"
 
 msgid "This {{eventLabel}} has been completed"
-msgstr ""
+msgstr "این {{eventLabel}} تکمیل شده است"
 
 msgid "You do not have access to uncomplete this {{eventLabel}}"
-msgstr ""
+msgstr "شما مجوز بازگرداندن این {{eventLabel}} به وضعیت ناقص را ندارید"
 
 msgid "This {{trackedEntityName}} is deactivated"
-msgstr ""
+msgstr "این {{trackedEntityName}} غیرفعال است"
 
 msgid "This tracked entity is deactivated"
-msgstr ""
+msgstr "این موجودیت تحت پیگیری غیرفعال است"
 
 msgid "You only have view access to the selected category combination"
-msgstr ""
+msgstr "شما فقط مجوز مشاهده ترکیب دسته‌بندی انتخاب‌شده را دارید"
 
 msgid "Add {{relationshipLabel}}"
-msgstr ""
+msgstr "افزودن {{relationshipLabel}}"
 
 msgid "No results found for "
-msgstr ""
+msgstr "نتیجه‌ای یافت نشد برای "
 
 msgid "Choose an {{orgUnitLabel}} in the form below"
-msgstr ""
+msgstr "در فرم زیر یک {{orgUnitLabel}} انتخاب کنید"
 
 msgid "None selected"
-msgstr ""
+msgstr "هیچ موردی انتخاب نشده است"
 
 msgid "Choose an {{orgUnitLabel}}"
-msgstr ""
+msgstr "انتخاب یک {{orgUnitLabel}}"
 
 msgid "Choose a {{categoryName}}"
-msgstr ""
+msgstr "انتخاب یک {{categoryName}}"
 
 msgid "Search for a {{categoryName}}"
-msgstr ""
+msgstr "جستجوی {{categoryName}}"
 
 msgid "Clear selection"
-msgstr ""
+msgstr "پاک کردن انتخاب"
 
 msgid "No programs available."
-msgstr ""
+msgstr "هیچ برنامه‌ای موجود نیست."
 
 msgid "Search for a program"
-msgstr ""
+msgstr "جستجوی برنامه"
 
 msgid "Some programs are being filtered by the chosen organisation unit"
-msgstr ""
+msgstr "برخی برنامه‌ها بر اساس واحد سازمانی انتخاب‌شده فیلتر شده‌اند"
 
 msgid "Show all programs"
-msgstr ""
+msgstr "نمایش همه برنامه‌ها"
 
 msgid "Choose a program"
 msgstr "انتخاب برنامه"
