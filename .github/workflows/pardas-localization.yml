@@ -1,0 +1,43 @@
+name: PardasHealth Capture localization checks
+
+on:
+  push:
+    branches: [work]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  localization:
+    runs-on: ubuntu-latest
+    env:
+      CI: 'true'
+      CYPRESS_INSTALL_BINARY: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: |
+          corepack enable
+          yarn install --frozen-lockfile
+      - name: Validate translation catalog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gettext
+          msgfmt --check -o /tmp/capture-fa.mo i18n/fa.po
+      - name: Run locale initialization regression tests
+        run: yarn test --watchAll=false --runInBand src/components/AppLoader/init.test.ts
+      - name: TypeScript validation
+        run: yarn tsc:check
+      - name: Build Capture App
+        run: yarn build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capture-localization-bundle
+          path: build/bundle/*.zip
+          if-no-files-found: error
