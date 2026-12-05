@@ -324,8 +324,8 @@ msgstr "آیا می‌خواهید {{enrollmentLabel}} و همه {{eventsLabel}}
 
 msgid "{{count}} {{eventLabel}} in {{programStageName}}"
 msgid_plural "{{count}} {{eventLabel}} in {{programStageName}}"
-msgstr[0] "{{count}} {{eventLabel}} in {{programStageName}}"
-msgstr[1] "{{count}} {{eventsLabel}} in {{programStageName}}"
+msgstr[0] "{{count}} {{eventLabel}} در {{programStageName}}"
+msgstr[1] "{{count}} {{eventsLabel}} در {{programStageName}}"
 
 msgid "Yes, complete {{enrollmentLabel}} and {{eventsLabel}}"
 msgstr "بله، {{enrollmentLabel}} و {{eventsLabel}} را تکمیل کن"
