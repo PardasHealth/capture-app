@@ -757,10 +757,10 @@ msgid "No available {{programStagesLabel}}"
 msgstr "هیچ {{programStagesLabel}} در دسترس نیست"
 
 msgid "Invalid {{enrollmentLabel}} id {{enrollmentId}}."
-msgstr ""
+msgstr "شناسه {{enrollmentLabel}} نامعتبر است: {{enrollmentId}}."
 
 msgid "Choose an {{enrollmentLabel}} to view the dashboard."
-msgstr ""
+msgstr "برای مشاهده داشبورد، یک {{enrollmentLabel}} انتخاب کنید."
 
 msgid ""
 "Choose a program to add new or see existing {{enrollmentsLabel}} for "
@@ -770,19 +770,19 @@ msgstr ""
 "{{teiDisplayName}}"
 
 msgid "{{programName}} has categories. Choose all categories to view dashboard."
-msgstr ""
+msgstr "{{programName}} دارای دسته‌بندی است. برای مشاهده داشبورد، همه دسته‌بندی‌ها را انتخاب کنید."
 
 msgid "There are no active {{enrollmentsLabel}}."
-msgstr ""
+msgstr "هیچ {{enrollmentsLabel}} فعالی وجود ندارد."
 
 msgid "Add new {{enrollmentLabel}} for {{teiDisplayName}} in this program."
-msgstr ""
+msgstr "افزودن {{enrollmentLabel}} جدید برای {{teiDisplayName}} در این برنامه."
 
 msgid "{{teiDisplayName}} is not enrolled in this program."
-msgstr ""
+msgstr "{{teiDisplayName}} در این برنامه ثبت‌نام نشده است."
 
 msgid "Enroll {{teiDisplayName}} in this program."
-msgstr ""
+msgstr "ثبت‌نام {{teiDisplayName}} در این برنامه."
 
 msgid ""
 "{{teiDisplayName}} is a {{tetName}} and cannot be enrolled in the "
@@ -794,16 +794,16 @@ msgstr ""
 "{{enrollmentLabel}}. "
 
 msgid "Enroll a new {{selectedTetName}} in this program."
-msgstr ""
+msgstr "ثبت‌نام {{selectedTetName}} جدید در این برنامه."
 
 msgid "{{programName}} is an event program and does not have {{enrollmentsLabel}}."
-msgstr ""
+msgstr "{{programName}} یک برنامه رویدادی است و {{enrollmentsLabel}} ندارد."
 
 msgid "Create a new {{eventLabel}} in this program."
-msgstr ""
+msgstr "ایجاد {{eventLabel}} جدید در این برنامه."
 
 msgid "View working list in this program."
-msgstr ""
+msgstr "مشاهده فهرست کاری این برنامه."
 
 msgid "{{enrollmentLabel}} with id \"{{enrollmentId}}\" does not exist"
 msgstr "{{enrollmentLabel}} with id \"{{enrollmentId}}\" does not exist"
@@ -822,55 +822,55 @@ msgstr ""
 "url."
 
 msgid "An error has occurred"
-msgstr ""
+msgstr "خطایی رخ داده است"
 
 msgid "Page is missing required values from URL"
-msgstr ""
+msgstr "مقادیر ضروری در نشانی صفحه وجود ندارند"
 
 msgid "There was an error opening the Page"
-msgstr ""
+msgstr "هنگام باز کردن صفحه خطایی رخ داد"
 
 msgid "There was an error loading the page"
-msgstr ""
+msgstr "هنگام بارگذاری صفحه خطایی رخ داد"
 
 msgid "{{programStageLabel}} is invalid"
-msgstr ""
+msgstr "{{programStageLabel}} نامعتبر است"
 
 msgid "{{programStageLabel}} not found"
-msgstr ""
+msgstr "{{programStageLabel}} یافت نشد"
 
 msgid "Report"
-msgstr ""
+msgstr "گزارش"
 
 msgid "Schedule"
-msgstr ""
+msgstr "زمان‌بندی"
 
 msgid "Refer"
-msgstr ""
+msgstr "ارجاع"
 
 msgid "You can't add any more {{ programStageName }} {{eventsLabel}}"
-msgstr ""
+msgstr "امکان افزودن {{eventsLabel}} بیشتر برای {{ programStageName }} وجود ندارد"
 
 msgid "Cancel without saving"
-msgstr ""
+msgstr "لغو بدون ذخیره"
 
 msgid "Choose a {{programStageLabel}} for a new {{eventLabel}}"
-msgstr ""
+msgstr "برای {{eventLabel}} جدید، یک {{programStageLabel}} انتخاب کنید"
 
 msgid "{{programStagesLabel}} could not be loaded"
-msgstr ""
+msgstr "بارگذاری {{programStagesLabel}} ممکن نبود"
 
 msgid "The category option is not valid for the selected {{orgUnitLabel}}."
-msgstr ""
+msgstr "گزینه دسته‌بندی برای {{orgUnitLabel}} انتخاب‌شده معتبر نیست."
 
 msgid "Please select a valid combination."
-msgstr ""
+msgstr "لطفاً ترکیب معتبری انتخاب کنید."
 
 msgid "Get started with Capture app"
-msgstr ""
+msgstr "شروع کار با برنامه ثبت داده‌ها"
 
 msgid "Report data"
-msgstr ""
+msgstr "گزارش داده‌ها"
 
 msgid ""
 "Choose a program and organisation unit to see existing data and create new "
@@ -880,25 +880,25 @@ msgstr ""
 "records."
 
 msgid "Click 'Search'. For program-specific results, choose a program first."
-msgstr ""
+msgstr "روی «جستجو» کلیک کنید. برای نتایج مختص یک برنامه، ابتدا برنامه را انتخاب کنید."
 
 msgid "Learn more about Capture app"
-msgstr ""
+msgstr "اطلاعات بیشتر درباره برنامه ثبت داده‌ها"
 
 msgid "Please select {{category}}."
-msgstr ""
+msgstr "لطفاً {{category}} را انتخاب کنید."
 
 msgid "Please select an {{orgUnitLabel}}"
-msgstr ""
+msgstr "لطفاً یک {{orgUnitLabel}} انتخاب کنید"
 
 msgid "See working list without {{orgUnitLabel}}"
-msgstr ""
+msgstr "مشاهده فهرست کاری بدون {{orgUnitLabel}}"
 
 msgid "Search for a {{trackedEntityName}}"
-msgstr ""
+msgstr "جستجوی {{trackedEntityName}}"
 
 msgid "Registered {{eventsLabel}}"
-msgstr ""
+msgstr "{{eventsLabel}} ثبت‌شده"
 
 msgid ""
 "You don't have access to create a {{trackedEntityName}} in the current "
@@ -908,43 +908,43 @@ msgstr ""
 "selections"
 
 msgid "Choose an {{orgUnitLabel}} to start reporting"
-msgstr ""
+msgstr "برای شروع گزارش‌دهی، یک {{orgUnitLabel}} انتخاب کنید"
 
 msgid "Choose the {{missingCategories}} to start reporting"
-msgstr ""
+msgstr "برای شروع گزارش‌دهی، {{missingCategories}} را انتخاب کنید"
 
 msgid "Save as new"
-msgstr ""
+msgstr "ذخیره به‌عنوان مورد جدید"
 
 msgid "New"
-msgstr ""
+msgstr "جدید"
 
 msgid "You can also choose a program from the top bar and create in that program"
-msgstr ""
+msgstr "همچنین می‌توانید برنامه‌ای را از نوار بالا انتخاب کرده و در آن مورد جدیدی ایجاد کنید"
 
 msgid "New {{enrollmentLabel}} in program{{escape}} {{programName}}"
-msgstr ""
+msgstr "{{enrollmentLabel}} جدید در برنامه{{escape}} {{programName}}"
 
 msgid "Save {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "ذخیره {{trackedEntityTypeName}}"
 
 msgid "Save {{trackedEntityName}}"
-msgstr ""
+msgstr "ذخیره {{trackedEntityName}}"
 
 msgid "Enter details now is not available when creating a {{relationshipLabel}}"
-msgstr ""
+msgstr "هنگام ایجاد {{relationshipLabel}}، امکان وارد کردن جزئیات در همین لحظه وجود ندارد"
 
 msgid "Save new {{trackedEntityTypeName}} and link"
-msgstr ""
+msgstr "ذخیره {{trackedEntityTypeName}} جدید و برقراری ارتباط"
 
 msgid "Link"
-msgstr ""
+msgstr "برقراری ارتباط"
 
 msgid "Save as new {{trackedEntityName}}"
-msgstr ""
+msgstr "ذخیره به‌عنوان {{trackedEntityName}} جدید"
 
 msgid "Some programs are being filtered."
-msgstr ""
+msgstr "برخی برنامه‌ها فیلتر شده‌اند."
 
 msgid "Show all"
 msgstr "نمایش همه"
@@ -953,28 +953,28 @@ msgid "Program"
 msgstr "برنامه"
 
 msgid "Registration"
-msgstr ""
+msgstr "ثبت‌نام"
 
 msgid "Search results"
 msgstr "نتایج جستجو"
 
 msgid "No {{trackedEntityTypeName}} found."
-msgstr ""
+msgstr "هیچ {{trackedEntityTypeName}} یافت نشد."
 
 msgid "New search"
-msgstr ""
+msgstr "جستجوی جدید"
 
 msgid "Edit search"
-msgstr ""
+msgstr "ویرایش جستجو"
 
 msgid "Link to an existing {{trackedEntityType}}"
-msgstr ""
+msgstr "برقراری ارتباط با {{trackedEntityType}} موجود"
 
 msgid "Create new {{trackedEntityType}}"
-msgstr ""
+msgstr "ایجاد {{trackedEntityType}} جدید"
 
 msgid "Register"
-msgstr ""
+msgstr "ثبت"
 
 msgid "Back"
 msgstr "بازگشت"
@@ -985,7 +985,7 @@ msgstr[0] "{{count}} {{eventLabel}}"
 msgstr[1] "{{count}} {{eventsLabel}}"
 
 msgid "{{eventLabel}} details"
-msgstr ""
+msgstr "جزئیات {{eventLabel}}"
 
 msgid ""
 "Leaving this page will discard any selections you made for a new "
@@ -995,16 +995,16 @@ msgstr ""
 "{{relationshipLabel}}"
 
 msgid "Errors"
-msgstr ""
+msgstr "خطاها"
 
 msgid "This {{eventLabel}} doesn't have any {{notesLabel}}"
-msgstr ""
+msgstr "این {{eventLabel}} هیچ {{notesLabel}} ندارد"
 
 msgid "This {{eventLabel}} doesn't have any {{relationshipsLabel}}"
-msgstr ""
+msgstr "این {{eventLabel}} هیچ {{relationshipsLabel}} ندارد"
 
 msgid "Warnings"
-msgstr ""
+msgstr "هشدارها"
 
 msgid "{{eventLabel}} could not be loaded. Are you sure it exists?"
 msgstr ""
