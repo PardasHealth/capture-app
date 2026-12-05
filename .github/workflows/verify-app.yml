@@ -1,8 +1,11 @@
 name: 'dhis2: verify app'
 
 on:
+  workflow_dispatch:
   push:
     branches:
+      - work
+      - master
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
