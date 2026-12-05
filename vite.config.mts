@@ -6,6 +6,8 @@ const viteConfig = defineConfig((configEnv) => {
     return {
         clearScreen: mode !== 'development',
         resolve: {
+            // Keep locale registration and translation consumers on the same instance.
+            dedupe: ['@dhis2/d2-i18n', 'i18next'],
             alias: {
                 'capture-core': path.resolve(__dirname, 'src/core_modules/capture-core'),
                 'capture-ui': path.resolve(__dirname, 'src/core_modules/capture-ui'),
