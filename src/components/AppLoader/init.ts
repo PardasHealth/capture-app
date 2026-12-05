@@ -99,17 +99,14 @@ function setDateFnLocaleAsync(locale: string, weekdays: any, weekdaysShort: any,
     });
 }
 
-function changeI18nLocale(locale: string) {
-    (i18n as any).changeLanguage(locale);
-}
-
-function initI18n(locale: string) {
-    changeI18nLocale(locale);
+async function initI18n(locale: string) {
     (i18n as any).setDefaultNamespace('default');
+    await (i18n as any).changeLanguage(locale);
 }
 
 async function setLocaleDataAsync(uiLocale: string) {
-    const locale = uiLocale;
+    const locale = /^fa(?:[-_]IR)?$/i.test(uiLocale) ? 'fa' : uiLocale;
+    await initI18n(locale);
     await setMomentLocaleAsync(locale);
     const weekdays = moment.weekdays();
     const weekdaysShort = moment.weekdaysShort();
@@ -117,7 +114,6 @@ async function setLocaleDataAsync(uiLocale: string) {
     const firstDayOfWeek = (moment.localeData() as any).week.dow;
 
     await setDateFnLocaleAsync(locale, weekdays, weekdaysShort, firstDayOfWeek);
-    initI18n(locale);
 }
 
 async function initializeMetaDataAsync(dbLocale: string, onQueryApi: any) {
@@ -205,8 +201,8 @@ export async function initializeAsync({
             error);
     }
 
-    const uiLocale = userSettings.keyUiLocale;
-    const dbLocale = userSettings.keyDbLocale;
+    const uiLocale = userSettings?.keyUiLocale || 'en';
+    const dbLocale = userSettings?.keyDbLocale || 'en';
     await setLocaleDataAsync(uiLocale);
     await initializeSystemSettingsAsync({ ...systemSettings, baseUrl }, { uiLocale, captureScope, searchScope });
 
