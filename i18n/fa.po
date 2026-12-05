@@ -485,139 +485,139 @@ msgid "None"
 msgstr "هیچ‌کدام"
 
 msgid "Select user"
-msgstr ""
+msgstr "انتخاب کاربر"
 
 msgid "Please specify a range"
-msgstr ""
+msgstr "لطفاً یک بازه مشخص کنید"
 
 msgid "Start date must be before the end date"
-msgstr ""
+msgstr "تاریخ شروع باید قبل از تاریخ پایان باشد"
 
 msgid "From"
-msgstr ""
+msgstr "از"
 
 msgid "to"
-msgstr ""
+msgstr "تا"
 
 msgid "To"
-msgstr ""
+msgstr "تا"
 
 msgid "Period"
-msgstr ""
+msgstr "دوره"
 
 msgid "Please provide zero or a positive integer"
-msgstr ""
+msgstr "لطفاً صفر یا یک عدد صحیح مثبت وارد کنید"
 
 msgid "Please specify the number of days"
-msgstr ""
+msgstr "لطفاً تعداد روزها را مشخص کنید"
 
 msgid "Days in the past"
-msgstr ""
+msgstr "روزهای گذشته"
 
 msgid "Days in the future"
-msgstr ""
+msgstr "روزهای آینده"
 
 msgid "This week"
-msgstr ""
+msgstr "این هفته"
 
 msgid "This month"
-msgstr ""
+msgstr "این ماه"
 
 msgid "This year"
-msgstr ""
+msgstr "امسال"
 
 msgid "Last week"
-msgstr ""
+msgstr "هفته گذشته"
 
 msgid "Last month"
-msgstr ""
+msgstr "ماه گذشته"
 
 msgid "Last 3 months"
-msgstr ""
+msgstr "سه ماه گذشته"
 
 msgid "Absolute range"
-msgstr ""
+msgstr "بازه مطلق"
 
 msgid "Relative range"
-msgstr ""
+msgstr "بازه نسبی"
 
 msgid "Please specify a date"
-msgstr ""
+msgstr "لطفاً یک تاریخ مشخص کنید"
 
 msgid "The \"Before\" value must be after the \"After\" value"
 msgstr "The \"Before\" value must be after the \"After\" value"
 
 msgid "After"
-msgstr ""
+msgstr "بعد از"
 
 msgid "Date"
 msgstr "تاریخ"
 
 msgid "Time"
-msgstr ""
+msgstr "زمان"
 
 msgid "Before"
-msgstr ""
+msgstr "قبل از"
 
 msgid "Is empty"
-msgstr ""
+msgstr "خالی است"
 
 msgid "Is not empty"
-msgstr ""
+msgstr "خالی نیست"
 
 msgid "Minimum value cannot be greater than maximum value"
-msgstr ""
+msgstr "مقدار حداقل نمی‌تواند از مقدار حداکثر بیشتر باشد"
 
 msgid "Please provide a valid number"
-msgstr ""
+msgstr "لطفاً عدد معتبری وارد کنید"
 
 msgid "Please provide a valid integer"
-msgstr ""
+msgstr "لطفاً عدد صحیح معتبری وارد کنید"
 
 msgid "Please provide an integer between 0 and 100"
-msgstr ""
+msgstr "لطفاً عدد صحیحی بین ۰ و ۱۰۰ وارد کنید"
 
 msgid "Please provide a positive integer"
-msgstr ""
+msgstr "لطفاً عدد صحیح مثبت وارد کنید"
 
 msgid "Please provide a negative integer"
-msgstr ""
+msgstr "لطفاً عدد صحیح منفی وارد کنید"
 
 msgid "Min"
-msgstr ""
+msgstr "حداقل"
 
 msgid "Max"
-msgstr ""
+msgstr "حداکثر"
 
 msgid "Yes"
 msgstr "بله"
 
 msgid "Uploading file"
-msgstr ""
+msgstr "در حال بارگذاری فایل"
 
 msgid "selected"
-msgstr ""
+msgstr "انتخاب‌شده"
 
 msgid "Select file"
-msgstr ""
+msgstr "انتخاب فایل"
 
 msgid "No"
 msgstr "خیر"
 
 msgid "Uploading image"
-msgstr ""
+msgstr "در حال بارگذاری تصویر"
 
 msgid "Select image"
-msgstr ""
+msgstr "انتخاب تصویر"
 
 msgid "Type to filter options"
-msgstr ""
+msgstr "برای فیلتر گزینه‌ها تایپ کنید"
 
 msgid "No match found"
-msgstr ""
+msgstr "مورد مطابقی یافت نشد"
 
 msgid "Search for an {{orgUnitLabel}}"
-msgstr ""
+msgstr "جستجوی {{orgUnitLabel}}"
 
 msgid "Clear"
 msgstr "پاک کردن"
@@ -629,52 +629,52 @@ msgid "Description"
 msgstr "توضیحات"
 
 msgid "URL"
-msgstr ""
+msgstr "نشانی اینترنتی"
 
 msgid "Icon for {{field}}"
-msgstr ""
+msgstr "نماد {{field}}"
 
 msgid "start typing to search"
-msgstr ""
+msgstr "برای جستجو شروع به تایپ کنید"
 
 msgid "suggestions could not be retrieved"
-msgstr ""
+msgstr "دریافت پیشنهادها ممکن نبود"
 
 msgid "Data for offline list not present"
-msgstr ""
+msgstr "داده‌های فهرست آفلاین موجود نیست"
 
 msgid "No items to display"
-msgstr ""
+msgstr "موردی برای نمایش وجود ندارد"
 
 msgid "Tracked entity is deactivated"
-msgstr ""
+msgstr "موجودیت تحت پیگیری غیرفعال است"
 
 msgid "Select columns"
-msgstr ""
+msgstr "انتخاب ستون‌ها"
 
 msgid "Columns to show in table"
-msgstr ""
+msgstr "ستون‌های قابل نمایش در جدول"
 
 msgid "Save"
 msgstr "ذخیره"
 
 msgid "Column"
-msgstr ""
+msgstr "ستون"
 
 msgid "Visible"
-msgstr ""
+msgstr "قابل مشاهده"
 
 msgid "Update"
 msgstr "به‌روزرسانی"
 
 msgid "Reset filter"
-msgstr ""
+msgstr "بازنشانی فیلتر"
 
 msgid "Remove filter"
-msgstr ""
+msgstr "حذف فیلتر"
 
 msgid "Minimum characters to search is too high for this filter."
-msgstr ""
+msgstr "حداقل تعداد نویسه‌های لازم برای جستجو در این فیلتر بیش از حد زیاد است."
 
 msgid "Please enter at least {{minCharactersToSearch}} character to filter"
 msgid_plural "Please enter at least {{minCharactersToSearch}} character to filter"
@@ -682,79 +682,79 @@ msgstr[0] "Please enter at least {{minCharactersToSearch}} character to filter"
 msgstr[1] "Please enter at least {{minCharactersToSearch}} characters to filter"
 
 msgid "Locked to{{escape}} {{buttonText}}"
-msgstr ""
+msgstr "محدود به{{escape}} {{buttonText}}"
 
 msgid "{{fromDate}} to {{toDate}}"
-msgstr ""
+msgstr "از {{fromDate}} تا {{toDate}}"
 
 msgid "after or equal to {{date}}"
-msgstr ""
+msgstr "بعد از یا برابر با {{date}}"
 
 msgid "before or equal to {{date}}"
-msgstr ""
+msgstr "قبل از یا برابر با {{date}}"
 
 msgid "{{start}} days in the past to {{end}} days in the future"
-msgstr ""
+msgstr "از {{start}} روز قبل تا {{end}} روز آینده"
 
 msgid "{{from}} to {{to}}"
-msgstr ""
+msgstr "از {{from}} تا {{to}}"
 
 msgid "greater than or equal to {{value}}"
-msgstr ""
+msgstr "بزرگ‌تر یا مساوی {{value}}"
 
 msgid "less than or equal to {{value}}"
-msgstr ""
+msgstr "کوچک‌تر یا مساوی {{value}}"
 
 msgid "after or equal to"
-msgstr ""
+msgstr "بعد از یا برابر با"
 
 msgid "before or equal to"
-msgstr ""
+msgstr "قبل از یا برابر با"
 
 msgid "More filters"
-msgstr ""
+msgstr "فیلترهای بیشتر"
 
 msgid "{{programStageLabel}} filters"
-msgstr ""
+msgstr "فیلترهای {{programStageLabel}}"
 
 msgid "Rows per page"
-msgstr ""
+msgstr "تعداد ردیف‌ها در هر صفحه"
 
 msgid "Could not get {{orgUnitLabel}}"
-msgstr ""
+msgstr "دریافت {{orgUnitLabel}} ممکن نبود"
 
 msgid "Program doesn't exist"
-msgstr ""
+msgstr "برنامه وجود ندارد"
 
 msgid "Selected program is invalid for selected {{orgUnitLabel}}"
-msgstr ""
+msgstr "برنامه انتخاب‌شده برای {{orgUnitLabel}} انتخاب‌شده معتبر نیست"
 
 msgid "Add {{noteLabel}}"
-msgstr ""
+msgstr "افزودن {{noteLabel}}"
 
 msgid "Write {{noteLabel}}"
-msgstr ""
+msgstr "نوشتن {{noteLabel}}"
 
 msgid "{{fieldName}} was blanked out and hidden by your last action"
-msgstr ""
+msgstr "در نتیجه آخرین اقدام شما، {{fieldName}} خالی و پنهان شد"
 
 msgid "Notice"
-msgstr ""
+msgstr "اطلاعیه"
 
 msgid "Close the notice"
-msgstr ""
+msgstr "بستن اطلاعیه"
 
 msgid "Quick actions"
-msgstr ""
+msgstr "اقدامات سریع"
 
 msgid "Schedule an {{eventLabel}}"
-msgstr ""
+msgstr "زمان‌بندی {{eventLabel}}"
 
 msgid "Make referral"
-msgstr ""
+msgstr "ایجاد ارجاع"
 
 msgid "No available {{programStagesLabel}}"
-msgstr ""
+msgstr "هیچ {{programStagesLabel}} در دسترس نیست"
 
 msgid "Invalid {{enrollmentLabel}} id {{enrollmentId}}."
 msgstr ""
