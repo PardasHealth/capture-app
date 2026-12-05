@@ -1,3 +1,4 @@
+import { describe, expect, it, jest } from '@jest/globals';
 import i18n from '@dhis2/d2-i18n';
 import { CurrentLocaleData } from 'capture-core/utils/localeData/CurrentLocaleData';
 import { getDateFnLocale } from './getDateFnLocale';
@@ -48,13 +49,13 @@ describe('Capture locale initialization', () => {
         let notifyStarted: () => void = () => {};
         const started = new Promise<void>(resolve => { notifyStarted = resolve; });
         const pending = new Promise<void>(resolve => { releaseLanguage = resolve; });
-        const changeLanguage = (i18n as any).changeLanguage as jest.Mock;
+        const changeLanguage = (i18n as any).changeLanguage as ReturnType<typeof jest.fn>;
         changeLanguage.mockImplementation(async (language: string) => {
             notifyStarted();
             await pending;
             activeLanguage = language;
         });
-        (i18n.t as jest.Mock).mockImplementation((key: string) => {
+        (i18n.t as ReturnType<typeof jest.fn>).mockImplementation((key: string) => {
             expect(activeLanguage).toBe(expected);
             return key === 'Today' && activeLanguage === 'fa' ? 'امروز' : key;
         });
