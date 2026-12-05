@@ -1424,22 +1424,22 @@ msgid "Set coordinates"
 msgstr "تعیین مختصات"
 
 msgid "Coordinates"
-msgstr ""
+msgstr "مختصات"
 
 msgid "Please provide valid coordinates"
-msgstr ""
+msgstr "لطفاً مختصات معتبری وارد کنید"
 
 msgid "Delete polygon"
-msgstr ""
+msgstr "حذف چندضلعی"
 
 msgid "Close without saving"
-msgstr ""
+msgstr "بستن بدون ذخیره"
 
 msgid "Finish drawing before saving"
-msgstr ""
+msgstr "پیش از ذخیره، ترسیم را کامل کنید"
 
 msgid "Set area"
-msgstr ""
+msgstr "تعیین محدوده"
 
 msgid ""
 "Transferring {{enrollmentLabel}} ownership from {{ownerOrgUnit}} to "
@@ -1449,7 +1449,7 @@ msgstr ""
 "{{newOrgUnit}}{{escape}}"
 
 msgid "Transfer Ownership"
-msgstr ""
+msgstr "انتقال مالکیت"
 
 msgid ""
 "Choose the {{orgUnitLabel}} to which {{enrollmentLabel}} ownership should "
@@ -1459,49 +1459,49 @@ msgstr ""
 "be transferred."
 
 msgid "{{enrollmentLabel}} date"
-msgstr ""
+msgstr "تاریخ {{enrollmentLabel}}"
 
 msgid "Incident date"
-msgstr ""
+msgstr "تاریخ وقوع"
 
 msgid "{{enrollmentLabel}} widget could not be loaded. Please try again later"
-msgstr ""
+msgstr "بارگذاری ابزارک {{enrollmentLabel}} ممکن نبود. لطفاً بعداً دوباره تلاش کنید"
 
 msgid "Started at{{escape}}"
-msgstr ""
+msgstr "زمان شروع{{escape}}"
 
 msgid "Owned by{{escape}}"
-msgstr ""
+msgstr "مالک{{escape}}"
 
 msgid "Cancelled"
 msgstr "لغوشده"
 
 msgid "Add coordinates"
-msgstr ""
+msgstr "افزودن مختصات"
 
 msgid "Add area"
-msgstr ""
+msgstr "افزودن محدوده"
 
 msgid "{{orgUnitLabel}} could not be retrieved. Please try again later."
-msgstr ""
+msgstr "دریافت {{orgUnitLabel}} ممکن نبود. لطفاً بعداً دوباره تلاش کنید."
 
 msgid "Saving to {{stageName}} for {{programName}} in {{orgUnitName}}"
-msgstr ""
+msgstr "در حال ذخیره در {{stageName}} برای {{programName}} در {{orgUnitName}}"
 
 msgid "Saving to {{stageName}} for {{programName}}"
-msgstr ""
+msgstr "در حال ذخیره در {{stageName}} برای {{programName}}"
 
 msgid "Program or {{programStageLabel}} is invalid"
-msgstr ""
+msgstr "برنامه یا {{programStageLabel}} نامعتبر است"
 
 msgid "{{notesLabel}} about this {{enrollmentLabel}}"
-msgstr ""
+msgstr "{{notesLabel}} درباره این {{enrollmentLabel}}"
 
 msgid "Write a {{noteLabel}} about this {{enrollmentLabel}}"
-msgstr ""
+msgstr "نوشتن {{noteLabel}} درباره این {{enrollmentLabel}}"
 
 msgid "This {{enrollmentLabel}} doesn't have any {{notesLabel}}"
-msgstr ""
+msgstr "این {{enrollmentLabel}} هیچ {{notesLabel}} ندارد"
 
 msgid "Error"
 msgstr "خطا"
@@ -1510,49 +1510,49 @@ msgid "Warning"
 msgstr "هشدار"
 
 msgid "{{programStageLabel}} not found in rules execution"
-msgstr ""
+msgstr "{{programStageLabel}} هنگام اجرای قواعد یافت نشد"
 
 msgid "Are you sure you want to delete this {{eventLabel}}? "
-msgstr ""
+msgstr "آیا از حذف این {{eventLabel}} مطمئن هستید؟ "
 
 msgid "Go to “Schedule” tab to reschedule this {{eventLabel}}"
-msgstr ""
+msgstr "برای زمان‌بندی مجدد این {{eventLabel}} به زبانه «زمان‌بندی» بروید"
 
 msgid "Scheduled date cannot be changed for {{ eventStatus }} {{eventsLabel}}"
-msgstr ""
+msgstr "تاریخ زمان‌بندی‌شده برای {{eventsLabel}} با وضعیت {{ eventStatus }} قابل تغییر نیست"
 
 msgid "Geometry (Area)"
-msgstr ""
+msgstr "هندسه (محدوده)"
 
 msgid "Geometry (Coordinate)"
-msgstr ""
+msgstr "هندسه (مختصات)"
 
 msgid "Polygon captured"
-msgstr ""
+msgstr "چندضلعی ثبت شد"
 
 msgid "No polygon captured"
-msgstr ""
+msgstr "هیچ چندضلعی ثبت نشده است"
 
 msgid "{{eventLabel}} completed"
-msgstr ""
+msgstr "{{eventLabel}} تکمیل شد"
 
 msgid "{{notesLabel}} about this {{eventLabel}}"
-msgstr ""
+msgstr "{{notesLabel}} درباره این {{eventLabel}}"
 
 msgid "Write a {{noteLabel}} about this {{eventLabel}}"
-msgstr ""
+msgstr "نوشتن {{noteLabel}} درباره این {{eventLabel}}"
 
 msgid "after"
-msgstr ""
+msgstr "بعد از"
 
 msgid "before"
-msgstr ""
+msgstr "قبل از"
 
 msgid "Scheduled automatically for {{suggestedScheduleDate}}"
-msgstr ""
+msgstr "به‌صورت خودکار برای {{suggestedScheduleDate}} زمان‌بندی شد"
 
 msgid "The scheduled date matches the suggested date, but can be changed if needed."
-msgstr ""
+msgstr "تاریخ زمان‌بندی با تاریخ پیشنهادی مطابقت دارد، اما در صورت نیاز قابل تغییر است."
 
 msgid "The scheduled date is {{count}} days {{position}} the suggested date."
 msgid_plural "The scheduled date is {{count}} days {{position}} the suggested date."
@@ -1560,7 +1560,7 @@ msgstr[0] "The scheduled date is {{count}} day {{position}} the suggested date."
 msgstr[1] "The scheduled date is {{count}} days {{position}} the suggested date."
 
 msgid "Schedule date / Due date"
-msgstr ""
+msgstr "تاریخ زمان‌بندی / تاریخ سررسید"
 
 msgid ""
 "Scheduling an {{eventLabel}} in {{stageName}} for {{programName}} in "
@@ -1570,34 +1570,34 @@ msgstr ""
 "{{orgUnitName}}"
 
 msgid "Scheduling an {{eventLabel}} in {{stageName}} for {{programName}}"
-msgstr ""
+msgstr "در حال زمان‌بندی {{eventLabel}} در {{stageName}} برای {{programName}}"
 
 msgid "Schedule info"
-msgstr ""
+msgstr "اطلاعات زمان‌بندی"
 
 msgid "{{eventLabel}} {{notesLabel}}"
-msgstr ""
+msgstr "{{notesLabel}} مربوط به {{eventLabel}}"
 
 msgid "Write a {{noteLabel}} about this scheduled {{eventLabel}}"
-msgstr ""
+msgstr "نوشتن {{noteLabel}} درباره این {{eventLabel}} زمان‌بندی‌شده"
 
 msgid "Feedback"
-msgstr ""
+msgstr "بازخورد"
 
 msgid "Indicators"
-msgstr ""
+msgstr "شاخص‌ها"
 
 msgid "Save {{noteLabel}}"
-msgstr ""
+msgstr "ذخیره {{noteLabel}}"
 
 msgid "Edit {{trackedEntityName}}"
-msgstr ""
+msgstr "ویرایش {{trackedEntityName}}"
 
 msgid "Save changes"
-msgstr ""
+msgstr "ذخیره تغییرات"
 
 msgid "Change information about this {{trackedEntityName}} here."
-msgstr ""
+msgstr "اطلاعات مربوط به این {{trackedEntityName}} را در اینجا تغییر دهید."
 
 msgid ""
 "Information about this {{enrollmentLabel}} can be edited in the "
@@ -1607,31 +1607,31 @@ msgstr ""
 "{{enrollmentLabel}} widget."
 
 msgid "{{trackedEntityName}} profile"
-msgstr ""
+msgstr "نمایه {{trackedEntityName}}"
 
 msgid "Profile"
-msgstr ""
+msgstr "نمایه"
 
 msgid "There is a problem with this form"
-msgstr ""
+msgstr "این فرم دارای مشکل است"
 
 msgid "There are warnings in this form"
-msgstr ""
+msgstr "این فرم دارای هشدار است"
 
 msgid "There was a problem saving changes"
-msgstr ""
+msgstr "هنگام ذخیره تغییرات مشکلی رخ داد"
 
 msgid "Try again or contact your system administrator for support"
-msgstr ""
+msgstr "دوباره تلاش کنید یا برای دریافت پشتیبانی با مدیر سامانه تماس بگیرید"
 
 msgid "Fix errors in the form to continue."
-msgstr ""
+msgstr "برای ادامه، خطاهای فرم را برطرف کنید."
 
 msgid "Activate {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "فعال‌سازی {{trackedEntityTypeName}}"
 
 msgid "Deactivate {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "غیرفعال‌سازی {{trackedEntityTypeName}}"
 
 msgid ""
 "Are you sure you want to activate this {{trackedEntityTypeName}}? This will "
@@ -1648,16 +1648,16 @@ msgstr ""
 "will change its status to inactive and only read operations will be allowed."
 
 msgid "Yes, activate {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "بله، {{trackedEntityTypeName}} را فعال کن"
 
 msgid "Yes, deactivate {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "بله، {{trackedEntityTypeName}} را غیرفعال کن"
 
 msgid "There was a problem activating the {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "هنگام فعال‌سازی {{trackedEntityTypeName}} مشکلی رخ داد"
 
 msgid "There was a problem deactivating the {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "هنگام غیرفعال‌سازی {{trackedEntityTypeName}} مشکلی رخ داد"
 
 msgid "You do not have access to delete this {{trackedEntityTypeName}}"
 msgstr ""
