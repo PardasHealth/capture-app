@@ -50,12 +50,18 @@ describe('Capture locale initialization', () => {
         const started = new Promise<void>(resolve => { notifyStarted = resolve; });
         const pending = new Promise<void>(resolve => { releaseLanguage = resolve; });
         const changeLanguage = (i18n as any).changeLanguage as ReturnType<typeof jest.fn>;
-        changeLanguage.mockImplementation(async (language: string) => {
+        changeLanguage.mockImplementation(async (language: unknown) => {
+            if (typeof language !== 'string') {
+                throw new TypeError('Expected a language string');
+            }
             notifyStarted();
             await pending;
             activeLanguage = language;
         });
-        (i18n.t as ReturnType<typeof jest.fn>).mockImplementation((key: string) => {
+        (i18n.t as ReturnType<typeof jest.fn>).mockImplementation((key: unknown) => {
+            if (typeof key !== 'string') {
+                throw new TypeError('Expected a translation key');
+            }
             expect(activeLanguage).toBe(expected);
             return key === 'Today' && activeLanguage === 'fa' ? 'امروز' : key;
         });
