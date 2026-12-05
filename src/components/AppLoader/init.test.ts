@@ -1,5 +1,7 @@
 import i18n from '@dhis2/d2-i18n';
 import { CurrentLocaleData } from 'capture-core/utils/localeData/CurrentLocaleData';
+import { getDateFnLocale } from './getDateFnLocale';
+import { getMomentLocale } from './getMomentLocale';
 import { initializeAsync } from './init';
 
 jest.mock('@dhis2/d2-i18n', () => ({
@@ -40,17 +42,23 @@ describe('Capture locale initialization', () => {
         ['fr', 'fr'],
         [undefined, 'en'],
     ])('initializes %s as %s before translating calendar labels', async (requested, expected) => {
+        jest.clearAllMocks();
         let activeLanguage = 'initial';
-        const changeLanguage = i18n.changeLanguage as jest.Mock;
+        let releaseLanguage: () => void = () => {};
+        let notifyStarted: () => void = () => {};
+        const started = new Promise<void>(resolve => { notifyStarted = resolve; });
+        const pending = new Promise<void>(resolve => { releaseLanguage = resolve; });
+        const changeLanguage = (i18n as any).changeLanguage as jest.Mock;
         changeLanguage.mockImplementation(async (language: string) => {
-            await Promise.resolve();
+            notifyStarted();
+            await pending;
             activeLanguage = language;
         });
         (i18n.t as jest.Mock).mockImplementation((key: string) => {
             expect(activeLanguage).toBe(expected);
             return key === 'Today' && activeLanguage === 'fa' ? 'امروز' : key;
         });
-        await initializeAsync({
+        const initialization = initializeAsync({
             onCacheExpired: jest.fn(),
             querySingleResource: jest.fn(async ({ resource }) => (
                 resource === 'me'
@@ -60,8 +68,19 @@ describe('Capture locale initialization', () => {
             serverVersion: {},
             baseUrl: 'http://localhost',
         });
+        await Promise.race([started, initialization.then(() => {
+            throw new Error('Initialization completed without changing language');
+        })]);
+        try {
+            expect(getMomentLocale).not.toHaveBeenCalled();
+            expect(getDateFnLocale).not.toHaveBeenCalled();
+            expect(i18n.t).not.toHaveBeenCalled();
+        } finally {
+            releaseLanguage();
+            await initialization;
+        }
         expect(changeLanguage).toHaveBeenLastCalledWith(expected);
-        expect(i18n.setDefaultNamespace).toHaveBeenLastCalledWith('default');
+        expect((i18n as any).setDefaultNamespace).toHaveBeenLastCalledWith('default');
         expect(CurrentLocaleData.get().todayLabelLong).toBe(expected === 'fa' ? 'امروز' : 'Today');
     });
 });
