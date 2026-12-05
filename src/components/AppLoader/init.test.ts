@@ -1,4 +1,7 @@
-import { describe, expect, it, jest } from '@jest/globals';
+import { describe, expect, it } from '@jest/globals';
+import type { jest as JestAPI } from '@jest/globals';
+
+declare const jest: typeof JestAPI;
 import i18n from '@dhis2/d2-i18n';
 import { CurrentLocaleData } from 'capture-core/utils/localeData/CurrentLocaleData';
 import { getDateFnLocale } from './getDateFnLocale';
