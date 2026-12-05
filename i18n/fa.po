@@ -35,7 +35,7 @@ msgstr ""
 "is not supported. See log for details."
 
 msgid "Please refresh the page (Either the server or the app version changed)"
-msgstr ""
+msgstr "لطفاً صفحه را تازه‌سازی کنید (نسخه سرور یا برنامه تغییر کرده است)"
 
 msgid "Bulk data entry"
 msgstr "ورود گروهی داده‌ها"
@@ -47,58 +47,58 @@ msgid "Search"
 msgstr "جستجو"
 
 msgid "Active {{enrollmentsLabel}}"
-msgstr ""
+msgstr "{{enrollmentsLabel}} فعال"
 
 msgid "Completed {{enrollmentsLabel}}"
-msgstr ""
+msgstr "{{enrollmentsLabel}} تکمیل‌شده"
 
 msgid "Cancelled {{enrollmentsLabel}}"
-msgstr ""
+msgstr "{{enrollmentsLabel}} لغوشده"
 
 msgid "{{enrollmentLabel}} dashboard"
-msgstr ""
+msgstr "داشبورد {{enrollmentLabel}}"
 
 msgid "View {{eventLabel}}"
-msgstr ""
+msgstr "مشاهده {{eventLabel}}"
 
 msgid "Edit {{eventLabel}}"
-msgstr ""
+msgstr "ویرایش {{eventLabel}}"
 
 msgid "New {{eventLabel}}"
-msgstr ""
+msgstr "{{eventLabel}} جدید"
 
 msgid "Loading..."
 msgstr "در حال بارگذاری..."
 
 msgid "{{eventLabel}} list"
-msgstr ""
+msgstr "فهرست {{eventLabel}}"
 
 msgid "More"
-msgstr ""
+msgstr "بیشتر"
 
 msgid "View {{programName}} dashboard"
-msgstr ""
+msgstr "مشاهده داشبورد {{programName}}"
 
 msgid "View dashboard"
-msgstr ""
+msgstr "مشاهده داشبورد"
 
 msgid "View active {{enrollmentLabel}}"
-msgstr ""
+msgstr "مشاهده {{enrollmentLabel}} فعال"
 
 msgid "Re-enroll in {{programName}}"
-msgstr ""
+msgstr "ثبت‌نام مجدد در {{programName}}"
 
 msgid "Enrolled"
-msgstr ""
+msgstr "ثبت‌نام‌شده"
 
 msgid "Previously enrolled"
-msgstr ""
+msgstr "قبلاً ثبت‌نام‌شده"
 
 msgid "Date of {{enrollmentLabel}}"
-msgstr ""
+msgstr "تاریخ {{enrollmentLabel}}"
 
 msgid "Last updated"
-msgstr ""
+msgstr "آخرین به‌روزرسانی"
 
 msgid "Lat"
 msgstr ""
@@ -211,7 +211,7 @@ msgid "Basic info"
 msgstr ""
 
 msgid "Status"
-msgstr ""
+msgstr "وضعیت"
 
 msgid "Assignee"
 msgstr ""
@@ -234,10 +234,10 @@ msgstr ""
 "already exists"
 
 msgid "Active"
-msgstr ""
+msgstr "فعال"
 
 msgid "Completed"
-msgstr ""
+msgstr "تکمیل‌شده"
 
 msgid "Please add or cancel the {{noteLabel}} before saving the {{eventLabel}}"
 msgstr ""
@@ -551,7 +551,7 @@ msgid "After"
 msgstr ""
 
 msgid "Date"
-msgstr ""
+msgstr "تاریخ"
 
 msgid "Time"
 msgstr ""
@@ -590,7 +590,7 @@ msgid "Max"
 msgstr ""
 
 msgid "Yes"
-msgstr ""
+msgstr "بله"
 
 msgid "Uploading file"
 msgstr ""
@@ -602,7 +602,7 @@ msgid "Select file"
 msgstr ""
 
 msgid "No"
-msgstr ""
+msgstr "خیر"
 
 msgid "Uploading image"
 msgstr ""
@@ -620,13 +620,13 @@ msgid "Search for an {{orgUnitLabel}}"
 msgstr ""
 
 msgid "Clear"
-msgstr ""
+msgstr "پاک کردن"
 
 msgid "No results found"
-msgstr ""
+msgstr "نتیجه‌ای یافت نشد"
 
 msgid "Description"
-msgstr ""
+msgstr "توضیحات"
 
 msgid "URL"
 msgstr ""
@@ -665,7 +665,7 @@ msgid "Visible"
 msgstr ""
 
 msgid "Update"
-msgstr ""
+msgstr "به‌روزرسانی"
 
 msgid "Reset filter"
 msgstr ""
@@ -956,7 +956,7 @@ msgid "Registration"
 msgstr ""
 
 msgid "Search results"
-msgstr ""
+msgstr "نتایج جستجو"
 
 msgid "No {{trackedEntityTypeName}} found."
 msgstr ""
@@ -977,7 +977,7 @@ msgid "Register"
 msgstr ""
 
 msgid "Back"
-msgstr ""
+msgstr "بازگشت"
 
 msgid "{{count}} {{eventLabel}}"
 msgid_plural "{{count}} {{eventLabel}}"
@@ -1073,7 +1073,7 @@ msgid "The {{enrollmentLabel}} {{eventLabel}} data could not be found"
 msgstr ""
 
 msgid "Loading"
-msgstr ""
+msgstr "در حال بارگذاری"
 
 msgid "An error occurred while loading the form"
 msgstr ""
@@ -1474,7 +1474,7 @@ msgid "Owned by{{escape}}"
 msgstr ""
 
 msgid "Cancelled"
-msgstr ""
+msgstr "لغوشده"
 
 msgid "Add coordinates"
 msgstr ""
@@ -1504,10 +1504,10 @@ msgid "This {{enrollmentLabel}} doesn't have any {{notesLabel}}"
 msgstr ""
 
 msgid "Error"
-msgstr ""
+msgstr "خطا"
 
 msgid "Warning"
-msgstr ""
+msgstr "هشدار"
 
 msgid "{{programStageLabel}} not found in rules execution"
 msgstr ""
@@ -1829,7 +1829,7 @@ msgid "An error occurred while loading the widget."
 msgstr ""
 
 msgid "Scheduled"
-msgstr ""
+msgstr "زمان‌بندی‌شده"
 
 msgid "Changelog"
 msgstr ""
@@ -2147,7 +2147,7 @@ msgid "Do you really want to delete the '{{templateName}}' view?"
 msgstr ""
 
 msgid "Confirm"
-msgstr ""
+msgstr "تأیید"
 
 msgid "Save As view"
 msgstr ""
@@ -2373,19 +2373,19 @@ msgstr[1] ""
 "have been hidden"
 
 msgid "Some {{attributesLabel}} are hidden"
-msgstr ""
+msgstr "برخی از {{attributesLabel}} پنهان هستند"
 
 msgid "Set coordinate"
-msgstr ""
+msgstr "تعیین مختصات"
 
 msgid "Page {{currentPage}}"
-msgstr ""
+msgstr "صفحه {{currentPage}}"
 
 msgid "Area on map saved"
-msgstr ""
+msgstr "محدوده روی نقشه ذخیره شد"
 
 msgid "Compatibility mode"
-msgstr ""
+msgstr "حالت سازگاری"
 
 msgid ""
 "This app is currently running in compatibility mode due to browser "
@@ -2398,11 +2398,11 @@ msgstr ""
 
 msgctxt "Application title"
 msgid "__MANIFEST_APP_TITLE"
-msgstr ""
+msgstr "ثبت داده‌ها"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Search TEI"
-msgstr ""
+msgstr "جستجوی موجودیت تحت پیگیری"
 
 msgid "Clear selections"
 msgstr "پاک کردن انتخاب‌ها"
