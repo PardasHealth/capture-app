@@ -101,49 +101,49 @@ msgid "Last updated"
 msgstr "آخرین به‌روزرسانی"
 
 msgid "Lat"
-msgstr ""
+msgstr "عرض جغرافیایی"
 
 msgid "Long"
-msgstr ""
+msgstr "طول جغرافیایی"
 
 msgid "lat{{escape}} {{latitudeValue}}"
-msgstr ""
+msgstr "عرض جغرافیایی{{escape}} {{latitudeValue}}"
 
 msgid "long{{escape}} {{longitudeValue}}"
-msgstr ""
+msgstr "طول جغرافیایی{{escape}} {{longitudeValue}}"
 
 msgid "Show less"
-msgstr ""
+msgstr "نمایش کمتر"
 
 msgid "Show more"
-msgstr ""
+msgstr "نمایش بیشتر"
 
 msgid "error encountered during field validation"
-msgstr ""
+msgstr "خطا هنگام اعتبارسنجی فیلد"
 
 msgid "error"
-msgstr ""
+msgstr "خطا"
 
 msgid "This value is validating"
-msgstr ""
+msgstr "این مقدار در حال اعتبارسنجی است"
 
 msgid "Async field update failed"
-msgstr ""
+msgstr "به‌روزرسانی غیرهمزمان فیلد ناموفق بود"
 
 msgid "Area"
-msgstr ""
+msgstr "محدوده"
 
 msgid "Coordinate"
-msgstr ""
+msgstr "مختصات"
 
 msgid "{{eventLabel}} - {{categoryDisplayName}}"
-msgstr ""
+msgstr "{{eventLabel}} - {{categoryDisplayName}}"
 
 msgid "{{enrollmentLabel}} - {{categoryDisplayName}}"
-msgstr ""
+msgstr "{{enrollmentLabel}} - {{categoryDisplayName}}"
 
 msgid "Complete {{eventLabel}}"
-msgstr ""
+msgstr "تکمیل {{eventLabel}}"
 
 msgid ""
 "The date entered belongs to an expired period. Enter a date after "
@@ -153,34 +153,34 @@ msgstr ""
 "{{firstValidDate}}."
 
 msgid "A value is required"
-msgstr ""
+msgstr "وارد کردن مقدار الزامی است"
 
 msgid "Please provide a valid date"
-msgstr ""
+msgstr "لطفاً تاریخ معتبری وارد کنید"
 
 msgid "{{ stageName }} - Basic info"
-msgstr ""
+msgstr "{{ stageName }} - اطلاعات پایه"
 
 msgid "{{ stageName }} - Assignee"
-msgstr ""
+msgstr "{{ stageName }} - مسئول"
 
 msgid "{{ stageName }} - Status"
-msgstr ""
+msgstr "{{ stageName }} - وضعیت"
 
 msgid "A date in the future is not allowed"
-msgstr ""
+msgstr "تاریخ آینده مجاز نیست"
 
 msgid "Saving a new {{enrollmentLabel}} in {{programName}} in {{orgUnitName}}."
-msgstr ""
+msgstr "در حال ذخیره {{enrollmentLabel}} جدید در {{programName}} در {{orgUnitName}}."
 
 msgid "Saving a {{trackedEntityName}} in {{programName}} in {{orgUnitName}}."
-msgstr ""
+msgstr "در حال ذخیره {{trackedEntityName}} در {{programName}} در {{orgUnitName}}."
 
 msgid "Cancel"
 msgstr "انصراف"
 
 msgid "Metadata error. see log for details"
-msgstr ""
+msgstr "خطای فراداده. برای جزئیات، گزارش را بررسی کنید"
 
 msgid ""
 "The selected {{enrollmentLabel}} category options are not a valid "
@@ -190,31 +190,31 @@ msgstr ""
 "combination."
 
 msgid "{{ stageName }} - Details"
-msgstr ""
+msgstr "{{ stageName }} - جزئیات"
 
 msgid "{{ stageName }} - {{ sectionName }}"
-msgstr ""
+msgstr "{{ stageName }} - {{ sectionName }}"
 
 msgid "Assigned user"
-msgstr ""
+msgstr "کاربر مسئول"
 
 msgid "Search for user"
-msgstr ""
+msgstr "جستجوی کاربر"
 
 msgid "Saving to {{programName}} in {{orgUnitName}}"
-msgstr ""
+msgstr "در حال ذخیره در {{programName}} در {{orgUnitName}}"
 
 msgid "Saving to {{programName}}"
-msgstr ""
+msgstr "در حال ذخیره در {{programName}}"
 
 msgid "Basic info"
-msgstr ""
+msgstr "اطلاعات پایه"
 
 msgid "Status"
 msgstr "وضعیت"
 
 msgid "Assignee"
-msgstr ""
+msgstr "مسئول"
 
 msgid ""
 "This is not an event program or the metadata is corrupt. See log for "
@@ -224,7 +224,7 @@ msgstr ""
 "details."
 
 msgid "This {{eventLabel}}"
-msgstr ""
+msgstr "این {{eventLabel}}"
 
 msgid ""
 "{{relationshipLabel}} of type {{relationshipTypeName}} to {{entityName}} "
@@ -240,37 +240,37 @@ msgid "Completed"
 msgstr "تکمیل‌شده"
 
 msgid "Please add or cancel the {{noteLabel}} before saving the {{eventLabel}}"
-msgstr ""
+msgstr "لطفاً پیش از ذخیره {{eventLabel}}، {{noteLabel}} را اضافه یا لغو کنید"
 
 msgid "Please provide a valid {{orgUnitLabel}}"
-msgstr ""
+msgstr "لطفاً {{orgUnitLabel}} معتبری وارد کنید"
 
 msgid "Save and add another"
-msgstr ""
+msgstr "ذخیره و افزودن مورد دیگر"
 
 msgid "Save and exit"
-msgstr ""
+msgstr "ذخیره و خروج"
 
 msgid "Finish"
-msgstr ""
+msgstr "پایان"
 
 msgid "Save without completing"
-msgstr ""
+msgstr "ذخیره بدون تکمیل"
 
 msgid "Complete"
-msgstr ""
+msgstr "تکمیل"
 
 msgid "No write access"
-msgstr ""
+msgstr "عدم دسترسی نوشتن"
 
 msgid "New {{titleText}}"
-msgstr ""
+msgstr "{{titleText}} جدید"
 
 msgid "Switch to form view"
-msgstr ""
+msgstr "تغییر به نمای فرم"
 
 msgid "Switch to row view"
-msgstr ""
+msgstr "تغییر به نمای ردیفی"
 
 msgid "{{count}} {{eventLabel}} added"
 msgid_plural "{{count}} {{eventLabel}} added"
@@ -278,19 +278,19 @@ msgstr[0] "{{count}} {{eventLabel}} added"
 msgstr[1] "{{count}} {{eventsLabel}} added"
 
 msgid "No {{eventsLabel}} added"
-msgstr ""
+msgstr "هیچ {{eventsLabel}} اضافه نشده است"
 
 msgid "Adding {{relationshipLabel}} to {{eventLabel}}."
-msgstr ""
+msgstr "در حال افزودن {{relationshipLabel}} به {{eventLabel}}."
 
 msgid "Go back to {{eventLabel}} without saving {{relationshipLabel}}"
-msgstr ""
+msgstr "بازگشت به {{eventLabel}} بدون ذخیره {{relationshipLabel}}"
 
 msgid "New {{eventLabel}} {{relationshipLabel}}"
-msgstr ""
+msgstr "{{relationshipLabel}} جدید برای {{eventLabel}}"
 
 msgid "Discard unsaved changes?"
-msgstr ""
+msgstr "تغییرات ذخیره‌نشده کنار گذاشته شوند؟"
 
 msgid ""
 "Leaving this page will discard the selections you made for a new "
@@ -300,34 +300,34 @@ msgstr ""
 "{{relationshipLabel}}"
 
 msgid "Yes, discard changes"
-msgstr ""
+msgstr "بله، تغییرات را کنار بگذار"
 
 msgid "No, cancel"
-msgstr ""
+msgstr "خیر، لغو"
 
 msgid "You don't have access to create an {{eventLabel}} in the current selections"
-msgstr ""
+msgstr "شما مجوز ایجاد {{eventLabel}} در انتخاب‌های فعلی را ندارید"
 
 msgid "Saving a {{trackedEntityName}}"
-msgstr ""
+msgstr "در حال ذخیره {{trackedEntityName}}"
 
 msgid "without"
-msgstr ""
+msgstr "بدون"
 
 msgid "enrollment"
-msgstr ""
+msgstr "ثبت‌نام"
 
 msgid "in"
-msgstr ""
+msgstr "در"
 
 msgid "Enroll in a program by selecting a program from the top bar."
-msgstr ""
+msgstr "با انتخاب یک برنامه از نوار بالا، در آن ثبت‌نام کنید."
 
 msgid "An error has occurred. See log for details"
-msgstr ""
+msgstr "خطایی رخ داده است. برای جزئیات، گزارش را بررسی کنید"
 
 msgid "{{programStageName}} completed"
-msgstr ""
+msgstr "{{programStageName}} تکمیل شد"
 
 msgid ""
 "Would you like to complete the {{enrollmentLabel}} and all active "
@@ -342,19 +342,19 @@ msgstr[0] "{{count}} {{eventLabel}} in {{programStageName}}"
 msgstr[1] "{{count}} {{eventsLabel}} in {{programStageName}}"
 
 msgid "Yes, complete {{enrollmentLabel}} and {{eventsLabel}}"
-msgstr ""
+msgstr "بله، {{enrollmentLabel}} و {{eventsLabel}} را تکمیل کن"
 
 msgid "Complete {{enrollmentLabel}} only"
-msgstr ""
+msgstr "فقط {{enrollmentLabel}} را تکمیل کن"
 
 msgid "Would you like to complete the {{enrollmentLabel}}?"
-msgstr ""
+msgstr "آیا می‌خواهید {{enrollmentLabel}} را تکمیل کنید؟"
 
 msgid "Complete {{enrollmentLabel}}"
-msgstr ""
+msgstr "تکمیل {{enrollmentLabel}}"
 
 msgid "A duplicate exists (but there were some errors, see log for details"
-msgstr ""
+msgstr "مورد تکراری وجود دارد (اما خطاهایی رخ داده است؛ برای جزئیات گزارش را بررسی کنید)"
 
 msgid ""
 "An item with this {{attributeName}} is already registered, but you don't "
@@ -364,7 +364,7 @@ msgstr ""
 "have access to it"
 
 msgid "You have already registered this {{attributeName}}"
-msgstr ""
+msgstr "شما قبلاً این {{attributeName}} را ثبت کرده‌اید"
 
 msgid ""
 "A {{trackedEntityTypeName}} with this {{attributeName}} is already "
@@ -374,115 +374,115 @@ msgstr ""
 "registered"
 
 msgid "Show registered {{trackedEntityTypeName}}"
-msgstr ""
+msgstr "نمایش {{trackedEntityTypeName}} ثبت‌شده"
 
 msgid "Registered person"
-msgstr ""
+msgstr "فرد ثبت‌شده"
 
 msgid "No item selected"
-msgstr ""
+msgstr "هیچ موردی انتخاب نشده است"
 
 msgid "Form foundation missing. See log for details"
-msgstr ""
+msgstr "ساختار پایه فرم موجود نیست. برای جزئیات، گزارش را بررسی کنید"
 
 msgid "validation failed"
-msgstr ""
+msgstr "اعتبارسنجی ناموفق بود"
 
 msgid "No feedback for this {{eventLabel}} yet"
-msgstr ""
+msgstr "هنوز بازخوردی برای این {{eventLabel}} وجود ندارد"
 
 msgid "No indicator output for this {{eventLabel}} yet"
-msgstr ""
+msgstr "هنوز خروجی شاخصی برای این {{eventLabel}} وجود ندارد"
 
 msgid "Generate new {{eventLabel}}"
-msgstr ""
+msgstr "ایجاد {{eventLabel}} جدید"
 
 msgid "Do you want to create another {{eventLabel}}?"
-msgstr ""
+msgstr "آیا می‌خواهید {{eventLabel}} دیگری ایجاد کنید؟"
 
 msgid "Yes, create new {{eventLabel}}"
-msgstr ""
+msgstr "بله، {{eventLabel}} جدید ایجاد کن"
 
 msgid "Back to form"
-msgstr ""
+msgstr "بازگشت به فرم"
 
 msgid "Save anyway"
-msgstr ""
+msgstr "در هر صورت ذخیره کن"
 
 msgid "Validation errors and warnings"
-msgstr ""
+msgstr "خطاها و هشدارهای اعتبارسنجی"
 
 msgid "Validation errors"
-msgstr ""
+msgstr "خطاهای اعتبارسنجی"
 
 msgid "Validation warnings"
-msgstr ""
+msgstr "هشدارهای اعتبارسنجی"
 
 msgid "Some operations are still running. Please wait."
-msgstr ""
+msgstr "برخی عملیات هنوز در حال اجرا هستند. لطفاً صبر کنید."
 
 msgid "Operations running"
-msgstr ""
+msgstr "عملیات در حال اجرا"
 
 msgid "Please select {{categoryName}}"
-msgstr ""
+msgstr "لطفاً {{categoryName}} را انتخاب کنید"
 
 msgid "No feedback for this {{enrollmentLabel}} yet"
-msgstr ""
+msgstr "هنوز بازخوردی برای این {{enrollmentLabel}} وجود ندارد"
 
 msgid "No indicator output for this {{enrollmentLabel}} yet"
-msgstr ""
+msgstr "هنوز خروجی شاخصی برای این {{enrollmentLabel}} وجود ندارد"
 
 msgid "View changelog"
-msgstr ""
+msgstr "مشاهده تاریخچه تغییرات"
 
 msgid "An error occurred when updating {{eventLabel}} status"
-msgstr ""
+msgstr "هنگام به‌روزرسانی وضعیت {{eventLabel}} خطایی رخ داد"
 
 msgid "Mark incomplete"
-msgstr ""
+msgstr "علامت‌گذاری به‌عنوان ناقص"
 
 msgid "Mark complete"
-msgstr ""
+msgstr "علامت‌گذاری به‌عنوان تکمیل‌شده"
 
 msgid "Delete"
 msgstr "حذف"
 
 msgid "An error occurred while deleting the {{eventLabel}}"
-msgstr ""
+msgstr "هنگام حذف {{eventLabel}} خطایی رخ داد"
 
 msgid "Delete {{eventLabel}}"
-msgstr ""
+msgstr "حذف {{eventLabel}}"
 
 msgid "Deleting an {{eventLabel}} is permanent and cannot be undone."
-msgstr ""
+msgstr "حذف {{eventLabel}} دائمی است و قابل بازگشت نیست."
 
 msgid "Are you sure you want to delete this {{eventLabel}}?"
-msgstr ""
+msgstr "آیا از حذف این {{eventLabel}} مطمئن هستید؟"
 
 msgid "Yes, delete {{eventLabel}}"
-msgstr ""
+msgstr "بله، {{eventLabel}} را حذف کن"
 
 msgid "Unskip"
-msgstr ""
+msgstr "لغو رد کردن"
 
 msgid "Skip"
-msgstr ""
+msgstr "رد کردن"
 
 msgid "Close"
 msgstr "بستن"
 
 msgid "Please select the user"
-msgstr ""
+msgstr "لطفاً کاربر را انتخاب کنید"
 
 msgid "Me"
-msgstr ""
+msgstr "من"
 
 msgid "Anyone"
-msgstr ""
+msgstr "هر کسی"
 
 msgid "None"
-msgstr ""
+msgstr "هیچ‌کدام"
 
 msgid "Select user"
 msgstr ""
